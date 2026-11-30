@@ -1,0 +1,41 @@
+# Quando cambia uno schema PDF dei nodi (o le aree in aree_nodi.json) aggiunge
+# ai PDF i pulsanti cliccabili per la versione scaricabile e salva il risultato
+# nello stesso ramo. Le aree non vengono ricalcolate: sono fisse in aree_nodi.json.
+name: Schemi PDF interattivi
+
+on:
+  push:
+    paths:
+      - "cbpc/T-T/schemi/**.pdf"
+      - "cbpc/T-T/strumenti/aree_nodi.json"
+      - "cbpc/T-T/strumenti/pdf_interattivi.py"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pdf-interattivi-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  pulsanti:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pypdf==6.17.0
+      - name: Aggiungi i pulsanti ai PDF che ne hanno bisogno
+        working-directory: cbpc/T-T
+        run: python3 strumenti/pdf_interattivi.py --tutti
+      - name: Salva i PDF aggiornati
+        run: |
+          if [ -n "$(git status --porcelain cbpc/T-T/schemi)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add cbpc/T-T/schemi
+            git commit -m "Schemi PDF: pulsanti cliccabili aggiornati da aree_nodi.json"
+            git push
+          fi

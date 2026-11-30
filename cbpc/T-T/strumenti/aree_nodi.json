@@ -1,9 +1,123 @@
 {
-  "_nota": "Aree cliccabili sugli schemi PDF dei nodi. Coordinate in punti PDF [x1, y1, x2, y2], origine in basso a sinistra. Dati dalla Scheda Verifica Nodi aggiornata (DL, novembre 2026).",
+  "_nota": "Aree cliccabili sugli schemi PDF dei nodi. Coordinate in punti PDF [x1, y1, x2, y2], origine in basso a sinistra. Dati dalla Scheda Verifica Nodi aggiornata (DL, novembre 2026). 'pagina' e' la dimensione [larghezza, altezza] del PDF su cui sono state misurate: un PDF nuovo deve avere la stessa impaginazione.",
   "nodi": {
+    "102": {
+      "pdf": "schemi/3_102_Istrice_S.pdf",
+      "titolo": "Nodo 102 - Istrice (vertice 3, tronco 1)",
+      "pagina": [
+        1190.0,
+        842.0
+      ],
+      "dati": {
+        "misuratore": "Codice misuratore di portata: 103K8000CXR (DN400)",
+        "quadro": "Stazione RTU: S.N. 0482024-TLC/UPS",
+        "pannello": "Pannello solare: A02250900551660",
+        "passo_uomo": "Passo d'uomo: 80x80 quadrato con coperchio",
+        "anelli": "Anelli di prolunga 150x160: 1"
+      },
+      "aree": [
+        {
+          "dato": "misuratore",
+          "rect": [
+            652,
+            589,
+            686,
+            620
+          ],
+          "nota": "planimetria, misuratore DN400"
+        },
+        {
+          "dato": "misuratore",
+          "rect": [
+            650,
+            242,
+            686,
+            282
+          ],
+          "nota": "sezione A-A, misuratore DN400"
+        },
+        {
+          "dato": "passo_uomo",
+          "rect": [
+            614,
+            554,
+            718,
+            656
+          ],
+          "nota": "planimetria, pozzetto 6"
+        },
+        {
+          "dato": "passo_uomo",
+          "rect": [
+            614,
+            397,
+            718,
+            410
+          ],
+          "nota": "sezione A-A, soletta pozzetto 6"
+        },
+        {
+          "dato": "anelli",
+          "rect": [
+            614,
+            282,
+            625,
+            410
+          ],
+          "nota": "sezione A-A, prolunga D"
+        },
+        {
+          "dato": "anelli",
+          "rect": [
+            708,
+            282,
+            719,
+            410
+          ],
+          "nota": "sezione A-A, prolunga D"
+        },
+        {
+          "dato": "misuratore",
+          "rect": [
+            53.9,
+            473.7,
+            277,
+            489.3
+          ],
+          "nota": "legenda",
+          "legenda": true
+        },
+        {
+          "dato": "passo_uomo",
+          "rect": [
+            53.9,
+            396.4,
+            353,
+            426.6
+          ],
+          "nota": "legenda",
+          "legenda": true
+        },
+        {
+          "dato": "anelli",
+          "rect": [
+            47,
+            246.7,
+            288.5,
+            262.4
+          ],
+          "nota": "legenda",
+          "legenda": true
+        }
+      ]
+    },
     "107": {
       "pdf": "schemi/5_107_Il Rio_I.pdf",
       "titolo": "Nodo 107 - Il Rio (vertice 11, tronco 1)",
+      "pagina": [
+        1191.0,
+        842.0
+      ],
       "dati": {
         "quadro": "Stazione RTU: S.N. 0742024",
         "pannello": "Pannello solare: 078901198256754",
@@ -13,30 +127,30 @@
         {
           "dato": "anelli",
           "rect": [
-            646.6,
-            233.4,
-            659.8,
-            283.8
+            666.9,
+            254.9,
+            680.1,
+            305.2
           ],
           "nota": "auto prolunga"
         },
         {
           "dato": "anelli",
           "rect": [
-            811.0,
-            221.4,
-            819.8,
-            284.2
+            831.3,
+            242.9,
+            840.1,
+            305.6
           ],
           "nota": "auto prolunga"
         },
         {
           "dato": "anelli",
           "rect": [
-            26.6,
-            36.2,
-            273.0,
-            51.0
+            47.1,
+            57.8,
+            293.4,
+            72.6
           ],
           "nota": "legenda",
           "legenda": true
@@ -46,6 +160,10 @@
     "211": {
       "pdf": "schemi/11_211_Castignoli_D.pdf",
       "titolo": "Nodo 211 - Castignoli (vertice 11, tronco 2)",
+      "pagina": [
+        1190.0,
+        842.0
+      ],
       "dati": {
         "misuratore": "Codice misuratore di portata: W4030A19000\nCodice quadro: W3304B19000",
         "motore": "Codice motore (attuatore elettrico): 6X00075936",
@@ -57,80 +175,80 @@
         {
           "dato": "misuratore",
           "rect": [
-            801.6,
-            654.8,
-            838.8,
-            691.6
+            822.1,
+            676.1,
+            859.3,
+            712.9
           ],
           "nota": "auto mis_plan"
         },
         {
           "dato": "misuratore",
           "rect": [
-            802.8,
-            125.2,
-            838.8,
-            164.4
+            823.3,
+            146.9,
+            859.3,
+            186.1
           ],
           "nota": "auto mis_sez"
         },
         {
           "dato": "motore",
           "rect": [
-            688.8,
-            662.4,
-            711.6,
-            684.4
+            709.3,
+            683.7,
+            732.1,
+            705.7
           ],
           "nota": "auto mot_plan"
         },
         {
           "dato": "motore",
           "rect": [
-            690.8,
-            175.2,
-            726.8,
-            198.4
+            711.3,
+            196.9,
+            747.3,
+            220.0
           ],
           "nota": "auto mot_sez"
         },
         {
           "dato": "quadro",
           "rect": [
-            800.6,
-            216.2,
-            838.6,
-            276.2
+            821.1,
+            237.8,
+            859.1,
+            297.8
           ],
           "nota": "auto tlc_sez"
         },
         {
           "dato": "pannello",
           "rect": [
-            811.0,
-            321.0,
-            829.0,
-            339.0
+            831.5,
+            342.6,
+            849.5,
+            360.6
           ],
           "nota": "auto richiamo C"
         },
         {
           "dato": "pannello",
           "rect": [
-            766.6,
-            298.2,
-            872.6,
-            398.2
+            787.1,
+            319.8,
+            893.1,
+            419.7
           ],
           "nota": "auto pannello (sopra stazione)"
         },
         {
           "dato": "misuratore",
           "rect": [
-            27.0,
-            435.8,
-            281.0,
-            452.2
+            47.8,
+            457.3,
+            301.7,
+            473.6
           ],
           "nota": "legenda",
           "legenda": true
@@ -138,10 +256,10 @@
         {
           "dato": "passo_uomo",
           "rect": [
-            27.0,
-            318.6,
-            331.4,
-            349.4
+            47.8,
+            340.1,
+            352.1,
+            370.9
           ],
           "nota": "legenda",
           "legenda": true
@@ -149,10 +267,10 @@
         {
           "dato": "motore",
           "rect": [
-            27.0,
-            274.6,
-            151.4,
-            291.0
+            47.8,
+            296.2,
+            172.1,
+            312.5
           ],
           "nota": "legenda",
           "legenda": true
@@ -160,10 +278,10 @@
         {
           "dato": "quadro",
           "rect": [
-            27.0,
-            230.2,
-            360.2,
-            246.6
+            47.8,
+            251.8,
+            380.8,
+            268.2
           ],
           "nota": "legenda",
           "legenda": true
@@ -171,10 +289,10 @@
         {
           "dato": "pannello",
           "rect": [
-            23.8,
-            24.6,
-            299.0,
-            51.4
+            44.6,
+            46.3,
+            319.7,
+            73.1
           ],
           "nota": "legenda",
           "legenda": true
@@ -184,6 +302,10 @@
     "216": {
       "pdf": "schemi/12_216_Molino_S.pdf",
       "titolo": "Nodo 216 - Molino (vertice 12, tronco 2)",
+      "pagina": [
+        1191.0,
+        842.0
+      ],
       "dati": {
         "misuratore": "Codice misuratore di portata: W4030C19000\nCodice quadro: W4030819000",
         "motore_mis": "Codice motore linea misuratore (attuatore elettrico): 6X00075935",
@@ -198,290 +320,290 @@
         {
           "dato": "passo_uomo",
           "rect": [
-            589,
-            718,
-            1007,
-            729
+            586.8,
+            721.1,
+            1004.8,
+            732.1
           ],
           "nota": "planimetria, lato superiore dei pozzetti"
         },
         {
           "dato": "passo_uomo",
           "rect": [
-            589,
-            308,
-            1007,
-            320
+            586.8,
+            311.1,
+            1004.9,
+            323.1
           ],
           "nota": "sezione A-A, solette di copertura"
         },
         {
           "dato": "passo_uomo",
           "rect": [
-            908.0,
-            735.9,
-            924.0,
-            751.9
+            905.8,
+            739.0,
+            921.8,
+            755.0
           ],
           "nota": "planimetria, richiamo 6"
         },
         {
           "dato": "passo_uomo",
           "rect": [
-            689.6,
-            87.7,
-            705.6,
-            103.7
+            687.4,
+            90.8,
+            703.4,
+            106.8
           ],
           "nota": "sezione A-A, richiamo 6 sinistro"
         },
         {
           "dato": "passo_uomo",
           "rect": [
-            893.6,
-            87.7,
-            909.6,
-            103.7
+            891.5,
+            90.8,
+            907.5,
+            106.8
           ],
           "nota": "sezione A-A, richiamo 6 destro"
         },
         {
           "dato": "misuratore",
           "rect": [
-            827,
-            662,
-            857,
-            690
+            824.8,
+            665.1,
+            854.8,
+            693.1
           ],
           "nota": "planimetria, misuratore (2)"
         },
         {
           "dato": "misuratore",
           "rect": [
-            827,
-            140,
-            859,
-            176
+            824.9,
+            143.1,
+            856.9,
+            179.1
           ],
           "nota": "sezione A-A, misuratore (2)"
         },
         {
           "dato": "misuratore",
           "rect": [
-            850.9,
-            735.9,
-            866.9,
-            751.9
+            848.7,
+            739.0,
+            864.7,
+            755.0
           ],
           "nota": "planimetria, richiamo 2"
         },
         {
           "dato": "misuratore",
           "rect": [
-            840.3,
-            207.0,
-            856.3,
-            223.0
+            838.2,
+            210.1,
+            854.2,
+            226.1
           ],
           "nota": "sezione A-A, richiamo 2"
         },
         {
           "dato": "motore_scarico",
           "rect": [
-            650,
-            666,
-            675,
-            687
+            647.8,
+            669.1,
+            672.8,
+            690.1
           ],
           "nota": "planimetria, attuatore (8) lato scarico, ovest"
         },
         {
           "dato": "motore_scarico",
           "rect": [
-            650,
-            188,
-            682,
-            210
+            647.8,
+            191.1,
+            679.8,
+            213.1
           ],
           "nota": "sezione A-A, attuatore (8) sinistro"
         },
         {
           "dato": "motore_scarico",
           "rect": [
-            667.7,
-            735.9,
-            683.7,
-            751.9
+            665.5,
+            739.0,
+            681.5,
+            755.0
           ],
           "nota": "planimetria, richiamo 8 sinistro"
         },
         {
           "dato": "motore_scarico",
           "rect": [
-            668.8,
-            220.2,
-            684.8,
-            236.2
+            666.6,
+            223.3,
+            682.6,
+            239.3
           ],
           "nota": "sezione A-A, richiamo 8 sinistro"
         },
         {
           "dato": "motore_mis",
           "rect": [
-            947,
-            666,
-            969,
-            687
+            944.8,
+            669.1,
+            966.8,
+            690.1
           ],
           "nota": "planimetria, attuatore (8) lato misuratore, est"
         },
         {
           "dato": "motore_mis",
           "rect": [
-            941,
-            188,
-            970,
-            210
+            938.9,
+            191.1,
+            967.9,
+            213.1
           ],
           "nota": "sezione A-A, attuatore (8) destro"
         },
         {
           "dato": "motore_mis",
           "rect": [
-            969.2,
-            735.9,
-            985.2,
-            751.9
+            967.0,
+            739.0,
+            983.0,
+            755.0
           ],
           "nota": "planimetria, richiamo 8 destro"
         },
         {
           "dato": "motore_mis",
           "rect": [
-            961.9,
-            216.9,
-            977.9,
-            232.9
+            959.8,
+            220.0,
+            975.8,
+            236.0
           ],
           "nota": "sezione A-A, richiamo 8 destro"
         },
         {
           "dato": "quadro",
           "rect": [
-            819,
-            631,
-            860,
-            649
+            816.8,
+            634.1,
+            857.8,
+            652.1
           ],
           "nota": "planimetria, stazione TLC/RTU (10)"
         },
         {
           "dato": "quadro",
           "rect": [
-            819,
-            320,
-            860,
-            381
+            816.8,
+            323.1,
+            857.8,
+            384.1
           ],
           "nota": "sezione A-A, stazione TLC/RTU (10)"
         },
         {
           "dato": "quadro",
           "rect": [
-            796,
-            603,
-            812,
-            619
+            793.8,
+            606.1,
+            809.8,
+            622.1
           ],
           "nota": "planimetria, richiamo 10"
         },
         {
           "dato": "quadro",
           "rect": [
-            831.5,
-            387,
-            847.5,
-            403
+            829.3,
+            390.1,
+            845.3,
+            406.1
           ],
           "nota": "sezione A-A, richiamo 10"
         },
         {
           "dato": "pannello",
           "rect": [
-            812,
-            428,
-            889,
-            502
+            809.8,
+            431.1,
+            886.8,
+            505.1
           ],
           "nota": "sezione A-A, pannello solare (C)"
         },
         {
           "dato": "anelli",
           "rect": [
-            587,
-            216,
-            600,
-            311
+            584.8,
+            219.1,
+            597.8,
+            314.1
           ],
           "nota": "sezione A-A, prolunga (D)"
         },
         {
           "dato": "anelli",
           "rect": [
-            681,
-            216,
-            703,
-            311
+            678.8,
+            219.1,
+            700.8,
+            314.1
           ],
           "nota": "sezione A-A, prolunga (D)"
         },
         {
           "dato": "anelli",
           "rect": [
-            784,
-            216,
-            810,
-            311
+            781.8,
+            219.1,
+            807.8,
+            314.1
           ],
           "nota": "sezione A-A, prolunga (D)"
         },
         {
           "dato": "anelli",
           "rect": [
-            891,
-            216,
-            913,
-            311
+            888.8,
+            219.1,
+            910.9,
+            314.1
           ],
           "nota": "sezione A-A, prolunga (D)"
         },
         {
           "dato": "anelli",
           "rect": [
-            994,
-            216,
-            1007,
-            311
+            991.9,
+            219.1,
+            1004.9,
+            314.1
           ],
           "nota": "sezione A-A, prolunga (D)"
         },
         {
           "dato": "anelli",
           "rect": [
-            783,
-            333,
-            797,
-            347
+            780.8,
+            336.1,
+            794.8,
+            350.1
           ],
           "nota": "sezione A-A, richiamo D"
         },
         {
           "dato": "misuratore",
           "rect": [
-            54.3,
-            453.8,
-            281.3,
-            470.1
+            52.1,
+            456.9,
+            279.1,
+            473.2
           ],
           "nota": "legenda",
           "legenda": true
@@ -489,10 +611,10 @@
         {
           "dato": "passo_uomo",
           "rect": [
-            54.3,
-            336.0,
-            352.0,
-            366.9
+            52.1,
+            339.1,
+            349.8,
+            370.0
           ],
           "nota": "legenda",
           "legenda": true
@@ -500,10 +622,10 @@
         {
           "dato": "motore_mis",
           "rect": [
-            54.0,
-            291.8,
-            171.3,
-            308.0
+            51.8,
+            294.9,
+            169.1,
+            311.1
           ],
           "nota": "legenda",
           "legenda": true
@@ -511,10 +633,10 @@
         {
           "dato": "motore_scarico",
           "rect": [
-            54.0,
-            291.8,
-            171.3,
-            308.0
+            51.8,
+            294.9,
+            169.1,
+            311.1
           ],
           "nota": "legenda",
           "legenda": true
@@ -522,10 +644,10 @@
         {
           "dato": "quadro",
           "rect": [
-            46.9,
-            247.5,
-            381.0,
-            263.7
+            44.7,
+            250.6,
+            378.8,
+            266.8
           ],
           "nota": "legenda",
           "legenda": true
@@ -533,10 +655,10 @@
         {
           "dato": "pannello",
           "rect": [
-            46.9,
-            42.3,
-            320.5,
-            69.2
+            44.7,
+            45.4,
+            318.3,
+            72.3
           ],
           "nota": "legenda",
           "legenda": true
@@ -544,10 +666,10 @@
         {
           "dato": "anelli",
           "rect": [
-            46.9,
-            30.0,
-            292.3,
-            46.3
+            44.7,
+            33.1,
+            290.1,
+            49.4
           ],
           "nota": "legenda",
           "legenda": true
@@ -555,70 +677,70 @@
         {
           "dato": "tronchetti",
           "rect": [
-            511,
-            167,
-            536,
-            224
+            508.8,
+            170.1,
+            533.8,
+            227.1
           ],
           "nota": "sezione A-A, blocco B sinistro"
         },
         {
           "dato": "tronchetti",
           "rect": [
-            1054,
-            167,
-            1079,
-            224
+            1051.9,
+            170.1,
+            1076.9,
+            227.1
           ],
           "nota": "sezione A-A, blocco B destro"
         },
         {
           "dato": "tronchetti",
           "rect": [
-            479.4,
-            204,
-            495.4,
-            220
+            477.2,
+            207.1,
+            493.2,
+            223.1
           ],
           "nota": "sezione A-A, richiamo B"
         },
         {
           "dato": "tronchetti",
           "rect": [
-            1083.5,
-            206.2,
-            1099.5,
-            222.2
+            1081.4,
+            209.3,
+            1097.4,
+            225.3
           ],
           "nota": "sezione A-A, richiamo B"
         },
         {
           "dato": "tronchetti",
           "rect": [
-            503,
-            698.6,
-            519,
-            714.6
+            500.8,
+            701.7,
+            516.8,
+            717.7
           ],
           "nota": "planimetria, richiamo B"
         },
         {
           "dato": "tronchetti",
           "rect": [
-            1055.4,
-            706,
-            1071.4,
-            722
+            1053.2,
+            709.1,
+            1069.2,
+            725.1
           ],
           "nota": "planimetria, richiamo B"
         },
         {
           "dato": "tronchetti",
           "rect": [
-            47,
-            66,
-            355,
-            80
+            44.8,
+            69.1,
+            352.8,
+            83.1
           ],
           "nota": "legenda",
           "legenda": true
@@ -628,6 +750,10 @@
     "300": {
       "pdf": "schemi/13_300_Nicolini_D.pdf",
       "titolo": "Nodo 300 - Nicolini (vertice 13, tronco 3)",
+      "pagina": [
+        1190.0,
+        842.0
+      ],
       "dati": {
         "misuratore": "Codice misuratore di portata: W4030419000\nCodice quadro: W4030B19000",
         "motore": "Codice motore (attuatore elettrico): 6X00075941",
@@ -641,130 +767,130 @@
         {
           "dato": "misuratore",
           "rect": [
-            774.4,
-            603.2,
-            811.6,
-            640.0
+            794.9,
+            624.5,
+            832.1,
+            661.3
           ],
           "nota": "auto mis_plan"
         },
         {
           "dato": "misuratore",
           "rect": [
-            775.6,
-            142.4,
-            811.6,
-            181.6
+            796.1,
+            164.0,
+            832.1,
+            203.2
           ],
           "nota": "auto mis_sez"
         },
         {
           "dato": "motore",
           "rect": [
-            661.6,
-            611.2,
-            684.4,
-            633.2
+            682.1,
+            632.5,
+            704.9,
+            654.5
           ],
           "nota": "auto mot_plan"
         },
         {
           "dato": "motore",
           "rect": [
-            664.0,
-            192.8,
-            700.0,
-            216.0
+            684.6,
+            214.4,
+            720.5,
+            237.6
           ],
           "nota": "auto mot_sez"
         },
         {
           "dato": "quadro",
           "rect": [
-            773.8,
-            649.0,
-            813.8,
-            667.0
+            794.3,
+            670.3,
+            834.3,
+            688.3
           ],
           "nota": "auto tlc_plan"
         },
         {
           "dato": "quadro",
           "rect": [
-            791.0,
-            302.6,
-            829.0,
-            362.6
+            811.5,
+            324.1,
+            849.5,
+            384.1
           ],
           "nota": "auto tlc_sez"
         },
         {
           "dato": "pannello",
           "rect": [
-            757.0,
-            384.6,
-            863.0,
-            484.6
+            777.5,
+            406.0,
+            883.5,
+            506.0
           ],
           "nota": "auto pannello (sopra stazione)"
         },
         {
           "dato": "tronchetti",
           "rect": [
-            591.4,
-            165.4,
-            615.4,
-            237.4
+            612.0,
+            187.0,
+            636.0,
+            259.0
           ],
           "nota": "auto blocco B"
         },
         {
           "dato": "tronchetti",
           "rect": [
-            597.4,
-            644.6,
-            612.2,
-            659.4
+            618.0,
+            665.9,
+            632.8,
+            680.7
           ],
           "nota": "auto richiamo B"
         },
         {
           "dato": "anelli",
           "rect": [
-            638.2,
-            196.6,
-            652.2,
-            295.4
+            658.8,
+            218.2,
+            672.8,
+            316.9
           ],
           "nota": "auto prolunga"
         },
         {
           "dato": "anelli",
           "rect": [
-            835.4,
-            197.0,
-            849.4,
-            295.0
+            855.9,
+            218.6,
+            869.9,
+            316.5
           ],
           "nota": "auto prolunga"
         },
         {
           "dato": "passo_uomo",
           "rect": [
-            636.8,
-            294.2,
-            850.8,
-            306.2
+            657.4,
+            315.7,
+            871.3,
+            327.7
           ],
           "nota": "auto soletta"
         },
         {
           "dato": "misuratore",
           "rect": [
-            27.0,
-            435.8,
-            281.0,
-            452.2
+            47.8,
+            457.3,
+            301.7,
+            473.7
           ],
           "nota": "legenda",
           "legenda": true
@@ -772,10 +898,10 @@
         {
           "dato": "passo_uomo",
           "rect": [
-            27.0,
-            318.6,
-            331.4,
-            349.4
+            47.8,
+            340.1,
+            352.1,
+            370.9
           ],
           "nota": "legenda",
           "legenda": true
@@ -783,10 +909,10 @@
         {
           "dato": "motore",
           "rect": [
-            27.0,
-            274.6,
-            151.4,
-            291.0
+            47.8,
+            296.2,
+            172.1,
+            312.6
           ],
           "nota": "legenda",
           "legenda": true
@@ -794,10 +920,10 @@
         {
           "dato": "quadro",
           "rect": [
-            27.0,
-            229.8,
-            360.2,
-            246.2
+            47.8,
+            251.4,
+            380.9,
+            267.8
           ],
           "nota": "legenda",
           "legenda": true
@@ -805,10 +931,10 @@
         {
           "dato": "pannello",
           "rect": [
-            23.8,
-            24.6,
-            299.0,
-            51.4
+            44.6,
+            46.3,
+            319.7,
+            73.1
           ],
           "nota": "legenda",
           "legenda": true
@@ -816,10 +942,10 @@
         {
           "dato": "anelli",
           "rect": [
-            23.8,
-            12.6,
-            270.2,
-            27.4
+            44.6,
+            34.3,
+            290.9,
+            49.1
           ],
           "nota": "legenda",
           "legenda": true
@@ -827,10 +953,10 @@
         {
           "dato": "tronchetti",
           "rect": [
-            23.8,
-            47.4,
-            291.8,
-            61.8
+            44.6,
+            69.1,
+            312.5,
+            83.5
           ],
           "nota": "legenda",
           "legenda": true
@@ -840,6 +966,10 @@
     "304": {
       "pdf": "schemi/14_304_Tavernago_D.pdf",
       "titolo": "Nodo 304 - Tavernago (vertice 14, tronco 3)",
+      "pagina": [
+        1190.0,
+        842.0
+      ],
       "dati": {
         "misuratore": "Codice misuratore di portata: W4030B19000\nCodice quadro: W4030919000",
         "motore": "Codice motore (attuatore elettrico): 6X00075938",
@@ -853,130 +983,130 @@
         {
           "dato": "misuratore",
           "rect": [
-            789.6,
-            574.8,
-            826.8,
-            611.6
+            810.1,
+            595.1,
+            847.3,
+            631.9
           ],
           "nota": "auto mis_plan"
         },
         {
           "dato": "misuratore",
           "rect": [
-            790.8,
-            129.6,
-            826.8,
-            168.8
+            811.3,
+            150.2,
+            847.3,
+            189.4
           ],
           "nota": "auto mis_sez"
         },
         {
           "dato": "motore",
           "rect": [
-            676.8,
-            582.8,
-            699.6,
-            604.8
+            697.3,
+            603.1,
+            720.1,
+            625.1
           ],
           "nota": "auto mot_plan"
         },
         {
           "dato": "motore",
           "rect": [
-            678.8,
-            179.6,
-            714.8,
-            202.8
+            699.3,
+            200.2,
+            735.3,
+            223.4
           ],
           "nota": "auto mot_sez"
         },
         {
           "dato": "quadro",
           "rect": [
-            788.6,
-            620.6,
-            828.6,
-            638.6
+            809.1,
+            640.9,
+            849.1,
+            658.9
           ],
           "nota": "auto tlc_plan"
         },
         {
           "dato": "quadro",
           "rect": [
-            788.6,
-            261.4,
-            826.6,
-            321.4
+            809.1,
+            281.9,
+            847.1,
+            341.9
           ],
           "nota": "auto tlc_sez"
         },
         {
           "dato": "pannello",
           "rect": [
-            811.0,
-            384.6,
-            829.0,
-            402.6
+            831.5,
+            405.1,
+            849.5,
+            423.0
           ],
           "nota": "auto richiamo C"
         },
         {
           "dato": "pannello",
           "rect": [
-            754.6,
-            343.4,
-            860.6,
-            443.4
+            775.1,
+            363.9,
+            881.1,
+            463.8
           ],
           "nota": "auto pannello (sopra stazione)"
         },
         {
           "dato": "tronchetti",
           "rect": [
-            606.2,
-            152.6,
-            630.2,
-            224.6
+            626.8,
+            173.2,
+            650.8,
+            245.2
           ],
           "nota": "auto blocco B"
         },
         {
           "dato": "anelli",
           "rect": [
-            638.2,
-            202.6,
-            651.8,
-            253.0
+            658.8,
+            223.2,
+            672.3,
+            273.6
           ],
           "nota": "auto prolunga"
         },
         {
           "dato": "anelli",
           "rect": [
-            835.8,
-            202.6,
-            845.8,
-            253.0
+            856.3,
+            223.2,
+            866.3,
+            273.5
           ],
           "nota": "auto prolunga"
         },
         {
           "dato": "passo_uomo",
           "rect": [
-            636.8,
-            252.0,
-            847.2,
-            264.0
+            657.4,
+            272.5,
+            867.7,
+            284.6
           ],
           "nota": "auto soletta"
         },
         {
           "dato": "misuratore",
           "rect": [
-            27.0,
-            437.4,
-            281.0,
-            453.8
+            47.8,
+            457.9,
+            301.7,
+            474.3
           ],
           "nota": "legenda",
           "legenda": true
@@ -984,10 +1114,10 @@
         {
           "dato": "passo_uomo",
           "rect": [
-            27.0,
-            320.2,
-            331.4,
-            351.0
+            47.8,
+            340.7,
+            352.1,
+            371.5
           ],
           "nota": "legenda",
           "legenda": true
@@ -995,10 +1125,10 @@
         {
           "dato": "motore",
           "rect": [
-            27.0,
-            276.2,
-            151.4,
-            292.6
+            47.8,
+            296.8,
+            172.1,
+            313.2
           ],
           "nota": "legenda",
           "legenda": true
@@ -1006,10 +1136,10 @@
         {
           "dato": "quadro",
           "rect": [
-            27.0,
-            231.4,
-            360.2,
-            247.8
+            47.8,
+            252.0,
+            380.8,
+            268.4
           ],
           "nota": "legenda",
           "legenda": true
@@ -1017,10 +1147,10 @@
         {
           "dato": "pannello",
           "rect": [
-            23.8,
-            26.2,
-            299.0,
-            53.0
+            44.6,
+            46.9,
+            319.7,
+            73.7
           ],
           "nota": "legenda",
           "legenda": true
@@ -1028,10 +1158,10 @@
         {
           "dato": "anelli",
           "rect": [
-            23.8,
-            14.6,
-            270.2,
-            29.4
+            44.6,
+            35.3,
+            290.9,
+            50.2
           ],
           "nota": "legenda",
           "legenda": true
@@ -1039,10 +1169,10 @@
         {
           "dato": "tronchetti",
           "rect": [
-            23.8,
-            49.4,
-            291.8,
-            63.8
+            44.6,
+            70.1,
+            312.5,
+            84.5
           ],
           "nota": "legenda",
           "legenda": true
@@ -1052,6 +1182,10 @@
     "308": {
       "pdf": "schemi/15_308_Rio Frate_S.pdf",
       "titolo": "Nodo 308 - Rio Frate (vertice 15, tronco 3)",
+      "pagina": [
+        1191.0,
+        842.0
+      ],
       "dati": {
         "misuratore": "Codice misuratore di portata: W4031019000\nCodice quadro: W4031019000",
         "motore": "Codice motore (attuatore elettrico): 6X00075937",
@@ -1063,60 +1197,60 @@
         {
           "dato": "misuratore",
           "rect": [
-            745.6,
-            578.0,
-            782.8,
-            614.8
+            765.1,
+            599.4,
+            802.3,
+            636.1
           ],
           "nota": "auto mis_plan"
         },
         {
           "dato": "misuratore",
           "rect": [
-            748.0,
-            122.0,
-            784.0,
-            161.2
+            767.5,
+            143.6,
+            803.5,
+            182.8
           ],
           "nota": "auto mis_sez"
         },
         {
           "dato": "motore",
           "rect": [
-            634.0,
-            586.0,
-            656.8,
-            608.0
+            653.5,
+            607.3,
+            676.3,
+            629.3
           ],
           "nota": "auto mot_plan"
         },
         {
           "dato": "motore",
           "rect": [
-            636.0,
-            172.4,
-            672.0,
-            195.6
+            655.5,
+            194.0,
+            691.5,
+            217.2
           ],
           "nota": "auto mot_sez"
         },
         {
           "dato": "pannello",
           "rect": [
-            800.2,
-            341.4,
-            818.2,
-            359.4
+            819.7,
+            362.9,
+            837.7,
+            380.9
           ],
           "nota": "auto richiamo C"
         },
         {
           "dato": "misuratore",
           "rect": [
-            28.6,
-            435.8,
-            282.6,
-            452.2
+            48.4,
+            457.3,
+            302.3,
+            473.7
           ],
           "nota": "legenda",
           "legenda": true
@@ -1124,10 +1258,10 @@
         {
           "dato": "passo_uomo",
           "rect": [
-            28.6,
-            318.6,
-            333.0,
-            349.4
+            48.4,
+            340.1,
+            352.7,
+            370.9
           ],
           "nota": "legenda",
           "legenda": true
@@ -1135,10 +1269,10 @@
         {
           "dato": "motore",
           "rect": [
-            28.6,
-            274.6,
-            153.0,
-            291.0
+            48.4,
+            296.2,
+            172.7,
+            312.6
           ],
           "nota": "legenda",
           "legenda": true
@@ -1146,10 +1280,10 @@
         {
           "dato": "quadro",
           "rect": [
-            28.6,
-            229.8,
-            361.8,
-            246.2
+            48.4,
+            251.4,
+            381.5,
+            267.8
           ],
           "nota": "legenda",
           "legenda": true
@@ -1157,10 +1291,10 @@
         {
           "dato": "pannello",
           "rect": [
-            25.4,
-            24.6,
-            300.6,
-            51.4
+            45.2,
+            46.3,
+            320.3,
+            73.1
           ],
           "nota": "legenda",
           "legenda": true
@@ -1170,6 +1304,10 @@
     "311": {
       "pdf": "schemi/15A_311_Passerini_D.pdf",
       "titolo": "Nodo 311 - Passerini (vertice 15A, tronco 3)",
+      "pagina": [
+        1190.0,
+        842.0
+      ],
       "dati": {
         "misuratore": "Codice misuratore di portata: W3304519000\nCodice quadro: W4030719000",
         "motore": "Codice motore (attuatore elettrico): 6X00075939",
@@ -1183,140 +1321,140 @@
         {
           "dato": "misuratore",
           "rect": [
-            732.4,
-            643.6,
-            769.6,
-            680.4
+            752.9,
+            663.9,
+            790.1,
+            700.7
           ],
           "nota": "auto mis_plan"
         },
         {
           "dato": "misuratore",
           "rect": [
-            732.4,
-            122.8,
-            768.4,
-            162.0
+            752.9,
+            143.4,
+            788.9,
+            182.6
           ],
           "nota": "auto mis_sez"
         },
         {
           "dato": "motore",
           "rect": [
-            859.6,
-            651.6,
-            882.4,
-            673.6
+            880.1,
+            671.9,
+            902.9,
+            693.9
           ],
           "nota": "auto mot_plan"
         },
         {
           "dato": "motore",
           "rect": [
-            844.4,
-            172.8,
-            880.4,
-            196.0
+            864.9,
+            193.4,
+            900.9,
+            216.6
           ],
           "nota": "auto mot_sez"
         },
         {
           "dato": "quadro",
           "rect": [
-            734.2,
-            689.4,
-            774.2,
-            707.4
+            754.7,
+            709.7,
+            794.7,
+            727.7
           ],
           "nota": "auto tlc_plan"
         },
         {
           "dato": "quadro",
           "rect": [
-            730.6,
-            301.8,
-            768.6,
-            361.8
+            751.1,
+            322.3,
+            789.1,
+            382.3
           ],
           "nota": "auto tlc_sez"
         },
         {
           "dato": "pannello",
           "rect": [
-            737.8,
-            409.4,
-            755.8,
-            427.4
+            758.3,
+            429.9,
+            776.3,
+            447.9
           ],
           "nota": "auto richiamo C"
         },
         {
           "dato": "pannello",
           "rect": [
-            696.6,
-            383.8,
-            802.6,
-            483.8
+            717.1,
+            404.3,
+            823.1,
+            504.2
           ],
           "nota": "auto pannello (sopra stazione)"
         },
         {
           "dato": "tronchetti",
           "rect": [
-            929.0,
-            145.8,
-            953.0,
-            217.8
+            949.4,
+            166.4,
+            973.4,
+            238.4
           ],
           "nota": "auto blocco B"
         },
         {
           "dato": "anelli",
           "rect": [
-            718.2,
-            196.2,
-            732.2,
-            293.8
+            738.7,
+            216.8,
+            752.7,
+            314.3
           ],
           "nota": "auto prolunga"
         },
         {
           "dato": "anelli",
           "rect": [
-            812.2,
-            196.2,
-            835.4,
-            294.2
+            832.7,
+            216.8,
+            855.9,
+            314.7
           ],
           "nota": "auto prolunga"
         },
         {
           "dato": "anelli",
           "rect": [
-            915.4,
-            196.2,
-            929.4,
-            293.8
+            935.8,
+            216.8,
+            949.8,
+            314.3
           ],
           "nota": "auto prolunga"
         },
         {
           "dato": "passo_uomo",
           "rect": [
-            716.8,
-            292.8,
-            930.8,
-            304.8
+            737.3,
+            313.3,
+            951.2,
+            325.3
           ],
           "nota": "auto soletta"
         },
         {
           "dato": "misuratore",
           "rect": [
-            27.0,
-            437.0,
-            281.0,
-            453.4
+            47.8,
+            457.5,
+            301.7,
+            473.9
           ],
           "nota": "legenda",
           "legenda": true
@@ -1324,10 +1462,10 @@
         {
           "dato": "passo_uomo",
           "rect": [
-            27.0,
-            320.2,
-            331.4,
-            351.0
+            47.8,
+            340.8,
+            352.1,
+            371.6
           ],
           "nota": "legenda",
           "legenda": true
@@ -1335,10 +1473,10 @@
         {
           "dato": "motore",
           "rect": [
-            27.0,
-            275.8,
-            151.4,
-            292.2
+            47.8,
+            296.4,
+            172.1,
+            312.8
           ],
           "nota": "legenda",
           "legenda": true
@@ -1346,10 +1484,10 @@
         {
           "dato": "quadro",
           "rect": [
-            27.0,
-            231.4,
-            360.2,
-            247.8
+            47.8,
+            252.0,
+            380.8,
+            268.4
           ],
           "nota": "legenda",
           "legenda": true
@@ -1357,10 +1495,10 @@
         {
           "dato": "pannello",
           "rect": [
-            23.8,
-            25.8,
-            299.0,
-            52.6
+            44.6,
+            46.5,
+            319.7,
+            73.3
           ],
           "nota": "legenda",
           "legenda": true
@@ -1368,10 +1506,10 @@
         {
           "dato": "anelli",
           "rect": [
-            23.8,
-            14.2,
-            270.2,
-            29.0
+            44.6,
+            34.9,
+            290.9,
+            49.7
           ],
           "nota": "legenda",
           "legenda": true
@@ -1379,10 +1517,10 @@
         {
           "dato": "tronchetti",
           "rect": [
-            23.8,
-            49.0,
-            291.8,
-            63.4
+            44.6,
+            69.7,
+            312.5,
+            84.1
           ],
           "nota": "legenda",
           "legenda": true
@@ -1392,6 +1530,10 @@
     "315": {
       "pdf": "schemi/16_315_Ozzola_D.pdf",
       "titolo": "Nodo 315 - Ozzola (vertice 16, tronco 3)",
+      "pagina": [
+        1190.0,
+        842.0
+      ],
       "dati": {
         "misuratore": "Codice misuratore di portata: W4030819000\nCodice quadro: W4030219000",
         "motore": "Codice motore (attuatore elettrico): 6X00077524",
@@ -1405,120 +1547,120 @@
         {
           "dato": "misuratore",
           "rect": [
-            742.8,
-            635.6,
-            780.0,
-            672.4
+            762.1,
+            656.8,
+            799.3,
+            693.6
           ],
           "nota": "auto mis_plan"
         },
         {
           "dato": "misuratore",
           "rect": [
-            744.0,
-            132.0,
-            780.0,
-            171.2
+            763.3,
+            153.4,
+            799.3,
+            192.6
           ],
           "nota": "auto mis_sez"
         },
         {
           "dato": "motore",
           "rect": [
-            868.8,
-            643.6,
-            891.6,
-            665.6
+            888.1,
+            664.8,
+            910.9,
+            686.8
           ],
           "nota": "auto mot_plan"
         },
         {
           "dato": "motore",
           "rect": [
-            853.2,
-            182.0,
-            889.2,
-            205.2
+            872.5,
+            203.4,
+            908.5,
+            226.5
           ],
           "nota": "auto mot_sez"
         },
         {
           "dato": "quadro",
           "rect": [
-            743.8,
-            302.2,
-            781.8,
-            362.2
+            763.1,
+            323.5,
+            801.1,
+            383.5
           ],
           "nota": "auto tlc_sez"
         },
         {
           "dato": "pannello",
           "rect": [
-            803.0,
-            388.2,
-            821.0,
-            406.2
+            822.3,
+            409.5,
+            840.3,
+            427.5
           ],
           "nota": "auto richiamo C"
         },
         {
           "dato": "pannello",
           "rect": [
-            709.8,
-            384.2,
-            815.8,
-            484.2
+            729.1,
+            405.5,
+            835.1,
+            505.4
           ],
           "nota": "auto pannello (sopra stazione)"
         },
         {
           "dato": "tronchetti",
           "rect": [
-            994.6,
-            155.0,
-            1018.6,
-            227.0
+            1013.8,
+            176.4,
+            1037.8,
+            248.3
           ],
           "nota": "auto blocco B"
         },
         {
           "dato": "anelli",
           "rect": [
-            732.6,
-            196.6,
-            746.6,
-            294.6
+            751.9,
+            218.0,
+            765.9,
+            315.9
           ],
           "nota": "auto prolunga"
         },
         {
           "dato": "anelli",
           "rect": [
-            929.8,
-            197.0,
-            944.6,
-            294.6
+            949.1,
+            218.3,
+            963.8,
+            315.9
           ],
           "nota": "auto prolunga"
         },
         {
           "dato": "passo_uomo",
           "rect": [
-            731.2,
-            293.6,
-            946.0,
-            305.6
+            750.5,
+            314.9,
+            965.2,
+            326.9
           ],
           "nota": "auto soletta"
         },
         {
           "dato": "misuratore",
           "rect": [
-            28.2,
-            435.8,
-            282.2,
-            452.2
+            47.8,
+            457.1,
+            301.7,
+            473.5
           ],
           "nota": "legenda",
           "legenda": true
@@ -1526,10 +1668,10 @@
         {
           "dato": "passo_uomo",
           "rect": [
-            28.2,
-            318.6,
-            332.6,
-            349.4
+            47.8,
+            339.9,
+            352.1,
+            370.7
           ],
           "nota": "legenda",
           "legenda": true
@@ -1537,10 +1679,10 @@
         {
           "dato": "motore",
           "rect": [
-            28.2,
-            274.6,
-            152.6,
-            291.0
+            47.8,
+            296.0,
+            172.1,
+            312.4
           ],
           "nota": "legenda",
           "legenda": true
@@ -1548,10 +1690,10 @@
         {
           "dato": "quadro",
           "rect": [
-            28.2,
-            229.8,
-            361.4,
-            246.2
+            47.8,
+            251.2,
+            380.9,
+            267.6
           ],
           "nota": "legenda",
           "legenda": true
@@ -1559,10 +1701,10 @@
         {
           "dato": "pannello",
           "rect": [
-            25.0,
-            24.6,
-            300.2,
-            51.4
+            44.6,
+            46.1,
+            319.7,
+            72.9
           ],
           "nota": "legenda",
           "legenda": true
@@ -1570,10 +1712,10 @@
         {
           "dato": "anelli",
           "rect": [
-            25.0,
-            12.6,
-            271.4,
-            27.4
+            44.6,
+            34.1,
+            290.9,
+            48.9
           ],
           "nota": "legenda",
           "legenda": true
@@ -1581,10 +1723,10 @@
         {
           "dato": "tronchetti",
           "rect": [
-            25.0,
-            47.8,
-            293.0,
-            62.2
+            44.6,
+            69.2,
+            312.5,
+            83.7
           ],
           "nota": "legenda",
           "legenda": true
@@ -1594,6 +1736,10 @@
     "317": {
       "pdf": "schemi/17_317_Scrocchi_D.pdf",
       "titolo": "Nodo 317 - Scrocchi (vertice 17, tronco 3)",
+      "pagina": [
+        1190.0,
+        842.0
+      ],
       "dati": {
         "misuratore": "Codice misuratore di portata: W4030919000\nCodice quadro: W3305319000",
         "motore": "Codice motore (attuatore elettrico): 6X00077522",
@@ -1607,130 +1753,130 @@
         {
           "dato": "misuratore",
           "rect": [
-            778.8,
-            654.0,
-            816.0,
-            690.8
+            799.3,
+            674.3,
+            836.5,
+            711.1
           ],
           "nota": "auto mis_plan"
         },
         {
           "dato": "misuratore",
           "rect": [
-            781.6,
-            141.6,
-            817.6,
-            180.8
+            802.1,
+            162.2,
+            838.1,
+            201.4
           ],
           "nota": "auto mis_sez"
         },
         {
           "dato": "motore",
           "rect": [
-            906.0,
-            662.0,
-            928.8,
-            684.0
+            926.5,
+            682.3,
+            949.3,
+            704.3
           ],
           "nota": "auto mot_plan"
         },
         {
           "dato": "motore",
           "rect": [
-            890.8,
-            191.6,
-            926.8,
-            214.8
+            911.3,
+            212.2,
+            947.3,
+            235.4
           ],
           "nota": "auto mot_sez"
         },
         {
           "dato": "quadro",
           "rect": [
-            831.0,
-            325.0,
-            869.0,
-            385.0
+            851.5,
+            345.5,
+            889.5,
+            405.5
           ],
           "nota": "auto tlc_sez"
         },
         {
           "dato": "pannello",
           "rect": [
-            824.6,
-            399.4,
-            842.6,
-            417.4
+            845.1,
+            419.8,
+            863.1,
+            437.8
           ],
           "nota": "auto richiamo C"
         },
         {
           "dato": "pannello",
           "rect": [
-            797.0,
-            407.0,
-            903.0,
-            507.0
+            817.5,
+            427.4,
+            923.5,
+            527.4
           ],
           "nota": "auto pannello (sopra stazione)"
         },
         {
           "dato": "tronchetti",
           "rect": [
-            975.8,
-            164.6,
-            999.8,
-            236.6
+            996.3,
+            185.2,
+            1020.3,
+            257.1
           ],
           "nota": "auto blocco B"
         },
         {
           "dato": "anelli",
           "rect": [
-            754.2,
-            197.4,
-            768.2,
-            319.4
+            774.7,
+            218.0,
+            788.7,
+            339.9
           ],
           "nota": "auto prolunga"
         },
         {
           "dato": "anelli",
           "rect": [
-            848.2,
-            197.4,
-            871.4,
-            316.6
+            868.7,
+            218.0,
+            891.9,
+            337.1
           ],
           "nota": "auto prolunga"
         },
         {
           "dato": "anelli",
           "rect": [
-            951.8,
-            197.4,
-            965.8,
-            316.6
+            972.3,
+            218.0,
+            986.3,
+            337.1
           ],
           "nota": "auto prolunga"
         },
         {
           "dato": "passo_uomo",
           "rect": [
-            752.8,
-            315.6,
-            967.2,
-            327.6
+            773.3,
+            336.1,
+            987.7,
+            348.1
           ],
           "nota": "auto soletta"
         },
         {
           "dato": "misuratore",
           "rect": [
-            27.0,
-            436.6,
-            281.0,
-            453.0
+            47.8,
+            457.1,
+            301.7,
+            473.5
           ],
           "nota": "legenda",
           "legenda": true
@@ -1738,10 +1884,10 @@
         {
           "dato": "passo_uomo",
           "rect": [
-            27.0,
-            319.4,
-            331.4,
-            350.2
+            47.8,
+            339.9,
+            352.1,
+            370.7
           ],
           "nota": "legenda",
           "legenda": true
@@ -1749,10 +1895,10 @@
         {
           "dato": "motore",
           "rect": [
-            27.0,
-            275.4,
-            151.4,
-            291.8
+            47.8,
+            296.0,
+            172.1,
+            312.4
           ],
           "nota": "legenda",
           "legenda": true
@@ -1760,10 +1906,10 @@
         {
           "dato": "quadro",
           "rect": [
-            27.0,
-            231.0,
-            360.2,
-            247.4
+            47.8,
+            251.6,
+            380.9,
+            268.0
           ],
           "nota": "legenda",
           "legenda": true
@@ -1771,10 +1917,10 @@
         {
           "dato": "pannello",
           "rect": [
-            23.8,
-            25.4,
-            299.0,
-            52.2
+            44.6,
+            46.1,
+            319.7,
+            72.9
           ],
           "nota": "legenda",
           "legenda": true
@@ -1782,10 +1928,10 @@
         {
           "dato": "anelli",
           "rect": [
-            23.8,
-            13.8,
-            270.2,
-            28.6
+            44.6,
+            34.6,
+            290.9,
+            49.4
           ],
           "nota": "legenda",
           "legenda": true
@@ -1793,10 +1939,10 @@
         {
           "dato": "tronchetti",
           "rect": [
-            23.8,
-            48.6,
-            291.8,
-            63.0
+            44.6,
+            69.3,
+            312.5,
+            83.7
           ],
           "nota": "legenda",
           "legenda": true
@@ -1806,6 +1952,10 @@
     "356": {
       "pdf": "schemi/18_356_Rio Sarturano_S.pdf",
       "titolo": "Nodo 356 - Rio Sarturano (vertice 18, tronco 3)",
+      "pagina": [
+        1191.0,
+        841.0
+      ],
       "dati": {
         "misuratore": "Codice misuratore di portata: Dato mancante\nCodice quadro: W3304419000",
         "motore_mis": "Codice motore linea misuratore (attuatore elettrico): 6X00075270",
@@ -1820,180 +1970,180 @@
         {
           "dato": "misuratore",
           "rect": [
-            794.4,
-            633.6,
-            831.6,
-            670.4
+            813.9,
+            654.8,
+            851.1,
+            691.6
           ],
           "nota": "auto mis_plan"
         },
         {
           "dato": "misuratore",
           "rect": [
-            804.4,
-            130.8,
-            840.4,
-            170.0
+            823.9,
+            152.3,
+            859.9,
+            191.5
           ],
           "nota": "auto mis_sez"
         },
         {
           "dato": "motore_mis",
           "rect": [
-            920.4,
-            641.6,
-            943.2,
-            663.6
+            939.9,
+            662.8,
+            962.7,
+            684.8
           ],
           "nota": "auto mot_plan"
         },
         {
           "dato": "motore_scarico",
           "rect": [
-            641.6,
-            641.6,
-            664.4,
-            663.6
+            661.2,
+            662.9,
+            684.0,
+            684.8
           ],
           "nota": "auto mot_plan"
         },
         {
           "dato": "motore_mis",
           "rect": [
-            914.0,
-            180.8,
-            950.0,
-            204.0
+            933.5,
+            202.3,
+            969.4,
+            225.5
           ],
           "nota": "auto mot_sez"
         },
         {
           "dato": "motore_scarico",
           "rect": [
-            635.2,
-            180.8,
-            671.2,
-            204.0
+            654.8,
+            202.3,
+            690.7,
+            225.5
           ],
           "nota": "auto mot_sez"
         },
         {
           "dato": "quadro",
           "rect": [
-            802.2,
-            298.2,
-            840.2,
-            358.2
+            821.7,
+            319.6,
+            859.7,
+            379.6
           ],
           "nota": "auto tlc_sez"
         },
         {
           "dato": "pannello",
           "rect": [
-            768.2,
-            380.2,
-            874.2,
-            480.2
+            787.7,
+            401.6,
+            893.7,
+            501.5
           ],
           "nota": "auto pannello (sopra stazione)"
         },
         {
           "dato": "tronchetti",
           "rect": [
-            501.8,
-            153.8,
-            525.8,
-            225.8
+            521.4,
+            175.4,
+            545.4,
+            247.3
           ],
           "nota": "auto blocco B"
         },
         {
           "dato": "tronchetti",
           "rect": [
-            1055.0,
-            153.8,
-            1079.0,
-            225.8
+            1074.4,
+            175.3,
+            1098.4,
+            247.3
           ],
           "nota": "auto blocco B"
         },
         {
           "dato": "tronchetti",
           "rect": [
-            485.8,
-            197.4,
-            500.6,
-            212.2
+            505.4,
+            219.0,
+            520.2,
+            233.8
           ],
           "nota": "auto richiamo B"
         },
         {
           "dato": "tronchetti",
           "rect": [
-            502.2,
-            670.2,
-            517.0,
-            685.0
+            521.8,
+            691.5,
+            536.6,
+            706.3
           ],
           "nota": "auto richiamo B"
         },
         {
           "dato": "anelli",
           "rect": [
-            793.0,
-            193.0,
-            807.4,
-            290.6
+            812.5,
+            214.5,
+            826.9,
+            312.1
           ],
           "nota": "auto prolunga"
         },
         {
           "dato": "anelli",
           "rect": [
-            887.4,
-            193.0,
-            910.6,
-            290.6
+            906.9,
+            214.5,
+            930.1,
+            312.0
           ],
           "nota": "auto prolunga"
         },
         {
           "dato": "anelli",
           "rect": [
-            672.6,
-            193.0,
-            695.0,
-            289.4
+            692.1,
+            214.5,
+            714.5,
+            310.9
           ],
           "nota": "auto prolunga"
         },
         {
           "dato": "anelli",
           "rect": [
-            990.6,
-            193.4,
-            1004.6,
-            289.8
+            1010.0,
+            214.9,
+            1024.0,
+            311.2
           ],
           "nota": "auto prolunga"
         },
         {
           "dato": "passo_uomo",
           "rect": [
-            671.2,
-            289.2,
-            1006.0,
-            301.2
+            690.7,
+            310.6,
+            1025.4,
+            322.7
           ],
           "nota": "auto soletta"
         },
         {
           "dato": "misuratore",
           "rect": [
-            28.6,
-            435.8,
-            282.6,
-            452.2
+            48.4,
+            457.2,
+            302.3,
+            473.7
           ],
           "nota": "legenda",
           "legenda": true
@@ -2001,10 +2151,10 @@
         {
           "dato": "passo_uomo",
           "rect": [
-            28.6,
-            318.6,
-            333.0,
-            349.4
+            48.4,
+            340.1,
+            352.7,
+            370.9
           ],
           "nota": "legenda",
           "legenda": true
@@ -2012,10 +2162,10 @@
         {
           "dato": "motore_mis",
           "rect": [
-            28.6,
-            274.2,
-            153.0,
-            290.6
+            48.4,
+            295.8,
+            172.7,
+            312.2
           ],
           "nota": "legenda",
           "legenda": true
@@ -2023,10 +2173,10 @@
         {
           "dato": "motore_scarico",
           "rect": [
-            28.6,
-            274.2,
-            153.0,
-            290.6
+            48.4,
+            295.8,
+            172.7,
+            312.2
           ],
           "nota": "legenda",
           "legenda": true
@@ -2034,10 +2184,10 @@
         {
           "dato": "quadro",
           "rect": [
-            28.6,
-            229.8,
-            361.8,
-            246.2
+            48.4,
+            251.4,
+            381.5,
+            267.8
           ],
           "nota": "legenda",
           "legenda": true
@@ -2045,10 +2195,10 @@
         {
           "dato": "pannello",
           "rect": [
-            25.4,
-            24.2,
-            300.6,
-            51.0
+            45.2,
+            45.9,
+            320.3,
+            72.7
           ],
           "nota": "legenda",
           "legenda": true
@@ -2056,10 +2206,10 @@
         {
           "dato": "anelli",
           "rect": [
-            25.4,
-            12.6,
-            271.8,
-            27.4
+            45.2,
+            34.3,
+            291.5,
+            49.1
           ],
           "nota": "legenda",
           "legenda": true
@@ -2067,10 +2217,10 @@
         {
           "dato": "tronchetti",
           "rect": [
-            25.4,
-            47.4,
-            293.4,
-            61.8
+            45.2,
+            69.1,
+            313.1,
+            83.5
           ],
           "nota": "legenda",
           "legenda": true
@@ -2080,6 +2230,10 @@
     "401": {
       "pdf": "schemi/19_401_Lago Lische_D.pdf",
       "titolo": "Nodo 401 - lago Lische (vertice 19, tronco 4)",
+      "pagina": [
+        1190.0,
+        842.0
+      ],
       "dati": {
         "misuratore": "Codice misuratore di portata: W3304819000\nCodice quadro: W4030E19000",
         "motore": "Codice motore (attuatore elettrico): 6X00075942",
@@ -2093,150 +2247,150 @@
         {
           "dato": "misuratore",
           "rect": [
-            795.2,
-            560.4,
-            832.4,
-            597.2
+            815.7,
+            581.7,
+            852.9,
+            618.4
           ],
           "nota": "auto mis_plan"
         },
         {
           "dato": "misuratore",
           "rect": [
-            796.4,
-            125.6,
-            832.4,
-            164.8
+            816.9,
+            147.2,
+            852.9,
+            186.4
           ],
           "nota": "auto mis_sez"
         },
         {
           "dato": "motore",
           "rect": [
-            682.4,
-            568.4,
-            705.2,
-            590.4
+            702.9,
+            589.7,
+            725.7,
+            611.6
           ],
           "nota": "auto mot_plan"
         },
         {
           "dato": "motore",
           "rect": [
-            684.4,
-            175.6,
-            720.4,
-            198.8
+            704.9,
+            197.2,
+            740.9,
+            220.4
           ],
           "nota": "auto mot_sez"
         },
         {
           "dato": "quadro",
           "rect": [
-            794.2,
-            606.2,
-            834.2,
-            624.2
+            814.7,
+            627.4,
+            854.7,
+            645.4
           ],
           "nota": "auto tlc_plan"
         },
         {
           "dato": "quadro",
           "rect": [
-            794.2,
-            301.8,
-            832.2,
-            361.8
+            814.7,
+            323.3,
+            852.7,
+            383.2
           ],
           "nota": "auto tlc_sez"
         },
         {
           "dato": "pannello",
           "rect": [
-            810.6,
-            403.0,
-            828.6,
-            421.0
+            831.1,
+            424.4,
+            849.1,
+            442.4
           ],
           "nota": "auto richiamo C"
         },
         {
           "dato": "pannello",
           "rect": [
-            760.2,
-            383.8,
-            866.2,
-            483.8
+            780.7,
+            405.2,
+            886.7,
+            505.1
           ],
           "nota": "auto pannello (sopra stazione)"
         },
         {
           "dato": "tronchetti",
           "rect": [
-            611.8,
-            148.6,
-            635.8,
-            220.6
+            632.4,
+            170.2,
+            656.4,
+            242.1
           ],
           "nota": "auto blocco B"
         },
         {
           "dato": "tronchetti",
           "rect": [
-            598.2,
-            601.4,
-            613.0,
-            616.2
+            618.8,
+            622.6,
+            633.6,
+            637.4
           ],
           "nota": "auto richiamo B"
         },
         {
           "dato": "anelli",
           "rect": [
-            732.2,
-            196.6,
-            746.2,
-            294.2
+            752.7,
+            218.2,
+            766.7,
+            315.7
           ],
           "nota": "auto prolunga"
         },
         {
           "dato": "anelli",
           "rect": [
-            750.2,
-            196.6,
-            764.2,
-            294.2
+            770.7,
+            218.2,
+            784.7,
+            315.7
           ],
           "nota": "auto prolunga"
         },
         {
           "dato": "anelli",
           "rect": [
-            844.6,
-            197.0,
-            858.6,
-            294.2
+            865.1,
+            218.5,
+            879.1,
+            315.7
           ],
           "nota": "auto prolunga"
         },
         {
           "dato": "passo_uomo",
           "rect": [
-            730.8,
-            293.2,
-            860.0,
-            305.2
+            751.3,
+            314.7,
+            880.5,
+            326.7
           ],
           "nota": "auto soletta"
         },
         {
           "dato": "misuratore",
           "rect": [
-            27.0,
-            436.6,
-            281.0,
-            453.0
+            47.8,
+            458.0,
+            301.7,
+            474.4
           ],
           "nota": "legenda",
           "legenda": true
@@ -2244,10 +2398,10 @@
         {
           "dato": "passo_uomo",
           "rect": [
-            27.0,
-            319.4,
-            331.4,
-            350.2
+            47.8,
+            340.9,
+            352.1,
+            371.7
           ],
           "nota": "legenda",
           "legenda": true
@@ -2255,10 +2409,10 @@
         {
           "dato": "motore",
           "rect": [
-            27.0,
-            275.4,
-            151.4,
-            291.8
+            47.8,
+            296.9,
+            172.1,
+            313.3
           ],
           "nota": "legenda",
           "legenda": true
@@ -2266,10 +2420,10 @@
         {
           "dato": "quadro",
           "rect": [
-            27.0,
-            230.6,
-            360.2,
-            247.0
+            47.8,
+            252.1,
+            380.8,
+            268.6
           ],
           "nota": "legenda",
           "legenda": true
@@ -2277,10 +2431,10 @@
         {
           "dato": "pannello",
           "rect": [
-            23.8,
-            25.4,
-            299.0,
-            52.2
+            44.6,
+            47.1,
+            319.7,
+            73.9
           ],
           "nota": "legenda",
           "legenda": true
@@ -2288,10 +2442,10 @@
         {
           "dato": "anelli",
           "rect": [
-            23.8,
-            13.4,
-            270.2,
-            28.2
+            44.6,
+            35.1,
+            290.9,
+            49.9
           ],
           "nota": "legenda",
           "legenda": true
@@ -2299,10 +2453,10 @@
         {
           "dato": "tronchetti",
           "rect": [
-            23.8,
-            48.2,
-            291.8,
-            62.6
+            44.6,
+            69.9,
+            312.5,
+            84.3
           ],
           "nota": "legenda",
           "legenda": true
@@ -2312,6 +2466,10 @@
     "404": {
       "pdf": "schemi/21_404_Dieci_D.pdf",
       "titolo": "Nodo 404 - Dieci (vertice 21, tronco 4)",
+      "pagina": [
+        1190.0,
+        842.0
+      ],
       "dati": {
         "misuratore": "Codice misuratore di portata: W3304119000\nCodice quadro: W4030A19000",
         "motore": "Codice motore (attuatore elettrico): 6X00075940",
@@ -2325,140 +2483,140 @@
         {
           "dato": "misuratore",
           "rect": [
-            792.0,
-            573.2,
-            829.2,
-            610.0
+            811.5,
+            593.5,
+            848.7,
+            630.3
           ],
           "nota": "auto mis_plan"
         },
         {
           "dato": "misuratore",
           "rect": [
-            793.2,
-            123.6,
-            829.2,
-            162.8
+            812.7,
+            144.2,
+            848.7,
+            183.4
           ],
           "nota": "auto mis_sez"
         },
         {
           "dato": "motore",
           "rect": [
-            679.2,
-            581.2,
-            702.0,
-            603.2
+            698.7,
+            601.5,
+            721.5,
+            623.5
           ],
           "nota": "auto mot_plan"
         },
         {
           "dato": "motore",
           "rect": [
-            681.2,
-            173.6,
-            717.2,
-            196.8
+            700.7,
+            194.2,
+            736.7,
+            217.4
           ],
           "nota": "auto mot_sez"
         },
         {
           "dato": "quadro",
           "rect": [
-            791.0,
-            619.0,
-            831.0,
-            637.0
+            810.5,
+            639.3,
+            850.5,
+            657.3
           ],
           "nota": "auto tlc_plan"
         },
         {
           "dato": "quadro",
           "rect": [
-            775.4,
-            303.8,
-            813.4,
-            363.8
+            794.9,
+            324.3,
+            832.9,
+            384.3
           ],
           "nota": "auto tlc_sez"
         },
         {
           "dato": "pannello",
           "rect": [
-            812.2,
-            413.0,
-            830.2,
-            431.0
+            831.7,
+            433.4,
+            849.7,
+            451.4
           ],
           "nota": "auto richiamo C"
         },
         {
           "dato": "pannello",
           "rect": [
-            741.4,
-            385.8,
-            847.4,
-            485.8
+            760.9,
+            406.2,
+            866.9,
+            506.2
           ],
           "nota": "auto pannello (sopra stazione)"
         },
         {
           "dato": "tronchetti",
           "rect": [
-            557.4,
-            146.6,
-            581.4,
-            218.6
+            577.0,
+            167.2,
+            601.0,
+            239.2
           ],
           "nota": "auto blocco B"
         },
         {
           "dato": "tronchetti",
           "rect": [
-            529.4,
-            178.2,
-            544.2,
-            193.0
+            549.0,
+            198.8,
+            563.8,
+            213.6
           ],
           "nota": "auto richiamo B"
         },
         {
           "dato": "anelli",
           "rect": [
-            638.6,
-            198.2,
-            653.0,
-            296.2
+            658.1,
+            218.8,
+            672.5,
+            316.7
           ],
           "nota": "auto prolunga"
         },
         {
           "dato": "anelli",
           "rect": [
-            836.2,
-            198.6,
-            850.2,
-            296.6
+            855.7,
+            219.2,
+            869.7,
+            317.1
           ],
           "nota": "auto prolunga"
         },
         {
           "dato": "passo_uomo",
           "rect": [
-            637.2,
-            295.4,
-            851.6,
-            307.4
+            656.7,
+            315.9,
+            871.1,
+            327.9
           ],
           "nota": "auto soletta"
         },
         {
           "dato": "misuratore",
           "rect": [
-            27.8,
-            436.6,
-            281.8,
-            453.0
+            47.6,
+            457.1,
+            301.5,
+            473.5
           ],
           "nota": "legenda",
           "legenda": true
@@ -2466,10 +2624,10 @@
         {
           "dato": "passo_uomo",
           "rect": [
-            27.8,
-            319.4,
-            332.2,
-            350.2
+            47.6,
+            339.9,
+            351.9,
+            370.8
           ],
           "nota": "legenda",
           "legenda": true
@@ -2477,10 +2635,10 @@
         {
           "dato": "motore",
           "rect": [
-            27.8,
-            275.4,
-            152.2,
-            291.8
+            47.6,
+            296.0,
+            171.9,
+            312.4
           ],
           "nota": "legenda",
           "legenda": true
@@ -2488,10 +2646,10 @@
         {
           "dato": "quadro",
           "rect": [
-            27.8,
-            230.6,
-            361.0,
-            247.0
+            47.6,
+            251.2,
+            380.6,
+            267.6
           ],
           "nota": "legenda",
           "legenda": true
@@ -2499,10 +2657,10 @@
         {
           "dato": "pannello",
           "rect": [
-            24.6,
-            25.4,
-            299.8,
-            52.2
+            44.4,
+            46.2,
+            319.5,
+            73.0
           ],
           "nota": "legenda",
           "legenda": true
@@ -2510,10 +2668,10 @@
         {
           "dato": "anelli",
           "rect": [
-            24.6,
-            13.8,
-            271.0,
-            28.6
+            44.4,
+            34.6,
+            290.7,
+            49.4
           ],
           "nota": "legenda",
           "legenda": true
@@ -2521,10 +2679,10 @@
         {
           "dato": "tronchetti",
           "rect": [
-            24.6,
-            48.6,
-            292.6,
-            63.0
+            44.4,
+            69.3,
+            312.3,
+            83.8
           ],
           "nota": "legenda",
           "legenda": true
@@ -2534,6 +2692,10 @@
     "408": {
       "pdf": "schemi/20_408_Canovetta_D.pdf",
       "titolo": "Nodo 408 - Canovetta (vertice 20, tronco 4)",
+      "pagina": [
+        1190.0,
+        842.0
+      ],
       "dati": {
         "misuratore": "Codice misuratore di portata: W4030719000\nCodice quadro: W4030D19000",
         "motore": "Codice motore (attuatore elettrico): 6X00077532",
@@ -2547,130 +2709,130 @@
         {
           "dato": "misuratore",
           "rect": [
-            723.6,
-            633.6,
-            760.8,
-            670.4
+            743.1,
+            654.9,
+            780.3,
+            691.7
           ],
           "nota": "auto mis_plan"
         },
         {
           "dato": "misuratore",
           "rect": [
-            724.8,
-            119.2,
-            760.8,
-            158.4
+            744.3,
+            140.8,
+            780.3,
+            180.0
           ],
           "nota": "auto mis_sez"
         },
         {
           "dato": "motore",
           "rect": [
-            849.6,
-            641.6,
-            872.4,
-            663.6
+            869.1,
+            662.9,
+            891.9,
+            684.9
           ],
           "nota": "auto mot_plan"
         },
         {
           "dato": "motore",
           "rect": [
-            834.0,
-            169.2,
-            870.0,
-            192.4
+            853.5,
+            190.7,
+            889.5,
+            213.9
           ],
           "nota": "auto mot_sez"
         },
         {
           "dato": "quadro",
           "rect": [
-            723.8,
-            302.6,
-            761.8,
-            362.6
+            743.3,
+            324.1,
+            781.3,
+            384.0
           ],
           "nota": "auto tlc_sez"
         },
         {
           "dato": "pannello",
           "rect": [
-            689.8,
-            384.6,
-            795.8,
-            484.6
+            709.3,
+            406.0,
+            815.3,
+            506.0
           ],
           "nota": "auto pannello (sopra stazione)"
         },
         {
           "dato": "tronchetti",
           "rect": [
-            918.6,
-            142.2,
-            942.6,
-            214.2
+            938.1,
+            163.7,
+            962.1,
+            235.7
           ],
           "nota": "auto blocco B"
         },
         {
           "dato": "tronchetti",
           "rect": [
-            920.2,
-            680.2,
-            935.0,
-            695.0
+            939.7,
+            701.4,
+            954.5,
+            716.2
           ],
           "nota": "auto richiamo B"
         },
         {
           "dato": "anelli",
           "rect": [
-            794.6,
-            196.6,
-            817.8,
-            306.2
+            814.1,
+            218.1,
+            837.3,
+            327.7
           ],
           "nota": "auto prolunga"
         },
         {
           "dato": "anelli",
           "rect": [
-            699.8,
-            197.4,
-            714.6,
-            295.4
+            719.3,
+            218.9,
+            734.1,
+            316.9
           ],
           "nota": "auto prolunga"
         },
         {
           "dato": "anelli",
           "rect": [
-            897.8,
-            197.0,
-            911.8,
-            295.4
+            917.3,
+            218.5,
+            931.3,
+            316.9
           ],
           "nota": "auto prolunga"
         },
         {
           "dato": "passo_uomo",
           "rect": [
-            698.4,
-            294.4,
-            913.2,
-            306.4
+            717.9,
+            315.9,
+            932.7,
+            327.9
           ],
           "nota": "auto soletta"
         },
         {
           "dato": "misuratore",
           "rect": [
-            27.8,
-            436.6,
-            281.8,
-            453.0
+            47.6,
+            458.0,
+            301.5,
+            474.5
           ],
           "nota": "legenda",
           "legenda": true
@@ -2678,10 +2840,10 @@
         {
           "dato": "passo_uomo",
           "rect": [
-            27.8,
-            319.4,
-            332.2,
-            350.2
+            47.6,
+            340.9,
+            351.9,
+            371.7
           ],
           "nota": "legenda",
           "legenda": true
@@ -2689,10 +2851,10 @@
         {
           "dato": "motore",
           "rect": [
-            27.8,
-            275.0,
-            152.2,
-            291.4
+            47.6,
+            296.5,
+            171.9,
+            312.9
           ],
           "nota": "legenda",
           "legenda": true
@@ -2700,10 +2862,10 @@
         {
           "dato": "quadro",
           "rect": [
-            27.8,
-            230.6,
-            361.0,
-            247.0
+            47.6,
+            252.1,
+            380.7,
+            268.6
           ],
           "nota": "legenda",
           "legenda": true
@@ -2711,10 +2873,10 @@
         {
           "dato": "pannello",
           "rect": [
-            24.6,
-            25.0,
-            299.8,
-            51.8
+            44.4,
+            46.7,
+            319.5,
+            73.5
           ],
           "nota": "legenda",
           "legenda": true
@@ -2722,10 +2884,10 @@
         {
           "dato": "anelli",
           "rect": [
-            24.6,
-            13.4,
-            271.0,
-            28.2
+            44.4,
+            35.1,
+            290.7,
+            49.9
           ],
           "nota": "legenda",
           "legenda": true
@@ -2733,10 +2895,10 @@
         {
           "dato": "tronchetti",
           "rect": [
-            24.6,
-            48.2,
-            292.6,
-            62.6
+            44.4,
+            69.9,
+            312.3,
+            84.3
           ],
           "nota": "legenda",
           "legenda": true
@@ -2746,6 +2908,10 @@
     "413": {
       "pdf": "schemi/22B_413_Grugni_D.pdf",
       "titolo": "Nodo 413 - Grugni (vertice 22B, tronco 4)",
+      "pagina": [
+        1190.0,
+        842.0
+      ],
       "dati": {
         "misuratore": "Codice misuratore di portata: W3305319000\nCodice quadro: W4030C19000",
         "motore": "Codice motore (attuatore elettrico): 6X00077528",
@@ -2759,210 +2925,210 @@
         {
           "dato": "passo_uomo",
           "rect": [
-            640,
-            627,
-            847,
-            641
+            659.5,
+            648.3,
+            866.4,
+            662.3
           ],
           "nota": "planimetria, lato superiore del pozzetto"
         },
         {
           "dato": "passo_uomo",
           "rect": [
-            640,
-            290,
-            848,
-            306
+            659.5,
+            311.5,
+            867.5,
+            327.5
           ],
           "nota": "sezione A-A, soletta di copertura"
         },
         {
           "dato": "passo_uomo",
           "rect": [
-            761,
-            504,
-            779,
-            522
+            780.5,
+            525.4,
+            798.5,
+            543.4
           ],
           "nota": "planimetria, richiamo 6"
         },
         {
           "dato": "misuratore",
           "rect": [
-            799,
-            565,
-            836,
-            602
+            818.5,
+            586.3,
+            855.5,
+            623.3
           ],
           "nota": "planimetria, misuratore (2)"
         },
         {
           "dato": "misuratore",
           "rect": [
-            800,
-            138,
-            836,
-            177
+            819.5,
+            159.6,
+            855.5,
+            198.6
           ],
           "nota": "sezione A-A, misuratore (2)"
         },
         {
           "dato": "misuratore",
           "rect": [
-            787,
-            504,
-            806,
-            523
+            806.5,
+            525.4,
+            825.5,
+            544.4
           ],
           "nota": "planimetria, richiamo 2"
         },
         {
           "dato": "misuratore",
           "rect": [
-            803,
-            183,
-            822,
-            202
+            822.5,
+            204.6,
+            841.5,
+            223.6
           ],
           "nota": "sezione A-A, richiamo 2"
         },
         {
           "dato": "motore",
           "rect": [
-            686,
-            573,
-            709,
-            595
+            705.5,
+            594.3,
+            728.5,
+            616.3
           ],
           "nota": "planimetria, attuatore (8)"
         },
         {
           "dato": "motore",
           "rect": [
-            688,
-            188,
-            724,
-            211
+            707.5,
+            209.6,
+            743.5,
+            232.6
           ],
           "nota": "sezione A-A, attuatore (8)"
         },
         {
           "dato": "motore",
           "rect": [
-            674,
-            506,
-            687,
-            521
+            693.5,
+            527.4,
+            706.5,
+            542.4
           ],
           "nota": "planimetria, richiamo 8"
         },
         {
           "dato": "motore",
           "rect": [
-            678,
-            207,
-            697,
-            226
+            697.5,
+            228.6,
+            716.5,
+            247.6
           ],
           "nota": "sezione A-A, richiamo 8"
         },
         {
           "dato": "quadro",
           "rect": [
-            797,
-            611,
-            837,
-            629
+            816.5,
+            632.3,
+            856.5,
+            650.3
           ],
           "nota": "planimetria, stazione TLC/RTU (10)"
         },
         {
           "dato": "quadro",
           "rect": [
-            797,
-            301,
-            837,
-            363
+            816.5,
+            322.5,
+            856.5,
+            384.5
           ],
           "nota": "sezione A-A, stazione TLC/RTU (10)"
         },
         {
           "dato": "quadro",
           "rect": [
-            859,
-            642,
-            875,
-            658
+            878.4,
+            663.3,
+            894.4,
+            679.3
           ],
           "nota": "planimetria, richiamo 10"
         },
         {
           "dato": "quadro",
           "rect": [
-            802,
-            368.6,
-            818,
-            384.6
+            821.5,
+            390.0,
+            837.5,
+            406.0
           ],
           "nota": "sezione A-A, richiamo 10"
         },
         {
           "dato": "pannello",
           "rect": [
-            758,
-            384,
-            834,
-            482
+            777.5,
+            405.4,
+            853.5,
+            503.4
           ],
           "nota": "sezione A-A, pannello solare (C)"
         },
         {
           "dato": "anelli",
           "rect": [
-            639.4,
-            198.1,
-            652.3,
-            291.7
+            658.9,
+            219.7,
+            671.8,
+            313.2
           ],
           "nota": "sezione A-A, prolunga (D)"
         },
         {
           "dato": "anelli",
           "rect": [
-            734.4,
-            198.1,
-            747.4,
-            291.7
+            753.9,
+            219.7,
+            766.9,
+            313.2
           ],
           "nota": "sezione A-A, prolunga (D)"
         },
         {
           "dato": "anelli",
           "rect": [
-            836.6,
-            198.1,
-            849.6,
-            291.7
+            856.1,
+            219.7,
+            869.1,
+            313.2
           ],
           "nota": "sezione A-A, prolunga (D)"
         },
         {
           "dato": "anelli",
           "rect": [
-            732.2,
-            316.2,
-            746.6,
-            330.6
+            751.7,
+            337.7,
+            766.1,
+            352.1
           ],
           "nota": "sezione A-A, richiamo D"
         },
         {
           "dato": "misuratore",
           "rect": [
-            28.8,
-            437.1,
-            280.8,
-            451.5
+            48.6,
+            458.6,
+            300.5,
+            473.0
           ],
           "nota": "legenda",
           "legenda": true
@@ -2970,10 +3136,10 @@
         {
           "dato": "passo_uomo",
           "rect": [
-            28.8,
-            319.8,
-            331.2,
-            348.6
+            48.6,
+            341.3,
+            350.9,
+            370.2
           ],
           "nota": "legenda",
           "legenda": true
@@ -2981,10 +3147,10 @@
         {
           "dato": "motore",
           "rect": [
-            28.8,
-            275.8,
-            151.2,
-            290.2
+            48.6,
+            297.4,
+            170.9,
+            311.8
           ],
           "nota": "legenda",
           "legenda": true
@@ -2992,10 +3158,10 @@
         {
           "dato": "quadro",
           "rect": [
-            28.8,
-            231.2,
-            360.0,
-            245.6
+            48.6,
+            252.8,
+            379.6,
+            267.2
           ],
           "nota": "legenda",
           "legenda": true
@@ -3003,10 +3169,10 @@
         {
           "dato": "pannello",
           "rect": [
-            25.9,
-            26.0,
-            298.8,
-            50.5
+            45.7,
+            47.7,
+            318.5,
+            72.3
           ],
           "nota": "legenda",
           "legenda": true
@@ -3014,10 +3180,10 @@
         {
           "dato": "anelli",
           "rect": [
-            25.9,
-            13.8,
-            270.0,
-            26.7
+            45.7,
+            35.5,
+            289.7,
+            48.5
           ],
           "nota": "legenda",
           "legenda": true
@@ -3025,30 +3191,30 @@
         {
           "dato": "tronchetti",
           "rect": [
-            554,
-            163,
-            575,
-            231
+            573.6,
+            184.6,
+            594.6,
+            252.6
           ],
           "nota": "sezione A-A, blocco B e tronchetto"
         },
         {
           "dato": "tronchetti",
           "rect": [
-            531,
-            190,
-            546,
-            205
+            550.6,
+            211.6,
+            565.6,
+            226.6
           ],
           "nota": "sezione A-A, richiamo B"
         },
         {
           "dato": "tronchetti",
           "rect": [
-            25.9,
-            49,
-            291.6,
-            61.5
+            45.7,
+            70.7,
+            311.3,
+            83.2
           ],
           "nota": "legenda",
           "legenda": true
@@ -3058,6 +3224,10 @@
     "414": {
       "pdf": "schemi/23_414_Rio Sarmato_D.pdf",
       "titolo": "Nodo 414 - Rio Sarmato (vertice 23, tronco 4)",
+      "pagina": [
+        1190.0,
+        842.0
+      ],
       "dati": {
         "misuratore": "Codice misuratore di portata: W4030219000\nCodice quadro: W4030419000",
         "motore": "Codice motore (attuatore elettrico): 6X00077529",
@@ -3071,150 +3241,150 @@
         {
           "dato": "misuratore",
           "rect": [
-            800.8,
-            599.6,
-            838.0,
-            636.4
+            820.3,
+            620.9,
+            857.5,
+            657.7
           ],
           "nota": "auto mis_plan"
         },
         {
           "dato": "misuratore",
           "rect": [
-            799.6,
-            119.6,
-            835.6,
-            158.8
+            819.1,
+            141.3,
+            855.1,
+            180.4
           ],
           "nota": "auto mis_sez"
         },
         {
           "dato": "motore",
           "rect": [
-            688.0,
-            607.6,
-            710.8,
-            629.6
+            707.5,
+            628.9,
+            730.3,
+            650.9
           ],
           "nota": "auto mot_plan"
         },
         {
           "dato": "motore",
           "rect": [
-            690.4,
-            169.6,
-            726.4,
-            192.8
+            709.9,
+            191.2,
+            745.9,
+            214.4
           ],
           "nota": "auto mot_sez"
         },
         {
           "dato": "quadro",
           "rect": [
-            800.2,
-            645.4,
-            840.2,
-            663.4
+            819.7,
+            666.7,
+            859.7,
+            684.7
           ],
           "nota": "auto tlc_plan"
         },
         {
           "dato": "quadro",
           "rect": [
-            800.2,
-            301.0,
-            838.2,
-            361.0
+            819.7,
+            322.5,
+            857.7,
+            382.5
           ],
           "nota": "auto tlc_sez"
         },
         {
           "dato": "pannello",
           "rect": [
-            766.2,
-            383.0,
-            872.2,
-            483.0
+            785.7,
+            404.5,
+            891.6,
+            504.4
           ],
           "nota": "auto pannello (sopra stazione)"
         },
         {
           "dato": "tronchetti",
           "rect": [
-            617.4,
-            142.6,
-            641.4,
-            214.6
+            636.9,
+            164.3,
+            660.9,
+            236.2
           ],
           "nota": "auto blocco B"
         },
         {
           "dato": "tronchetti",
           "rect": [
-            612.6,
-            643.8,
-            627.4,
-            658.6
+            632.1,
+            665.1,
+            646.9,
+            679.9
           ],
           "nota": "auto richiamo B"
         },
         {
           "dato": "tronchetti",
           "rect": [
-            593.8,
-            189.8,
-            608.6,
-            204.6
+            613.4,
+            211.4,
+            628.1,
+            226.2
           ],
           "nota": "auto richiamo B"
         },
         {
           "dato": "anelli",
           "rect": [
-            840.6,
-            195.4,
-            855.0,
-            293.4
+            860.1,
+            217.0,
+            874.5,
+            314.9
           ],
           "nota": "auto prolunga"
         },
         {
           "dato": "anelli",
           "rect": [
-            733.0,
-            195.4,
-            747.0,
-            293.0
+            752.5,
+            217.0,
+            766.5,
+            314.5
           ],
           "nota": "auto prolunga"
         },
         {
           "dato": "anelli",
           "rect": [
-            746.6,
-            195.8,
-            760.6,
-            293.0
+            766.1,
+            217.4,
+            780.1,
+            314.5
           ],
           "nota": "auto prolunga"
         },
         {
           "dato": "passo_uomo",
           "rect": [
-            731.6,
-            292.0,
-            856.4,
-            304.0
+            751.1,
+            313.5,
+            875.9,
+            325.5
           ],
           "nota": "auto soletta"
         },
         {
           "dato": "misuratore",
           "rect": [
-            27.8,
-            435.8,
-            281.8,
-            452.2
+            47.6,
+            457.3,
+            301.5,
+            473.6
           ],
           "nota": "legenda",
           "legenda": true
@@ -3222,10 +3392,10 @@
         {
           "dato": "passo_uomo",
           "rect": [
-            27.8,
-            318.6,
-            332.2,
-            349.4
+            47.6,
+            340.1,
+            351.9,
+            370.9
           ],
           "nota": "legenda",
           "legenda": true
@@ -3233,10 +3403,10 @@
         {
           "dato": "motore",
           "rect": [
-            27.8,
-            274.6,
-            152.2,
-            291.0
+            47.6,
+            296.2,
+            171.9,
+            312.6
           ],
           "nota": "legenda",
           "legenda": true
@@ -3244,10 +3414,10 @@
         {
           "dato": "quadro",
           "rect": [
-            27.8,
-            230.2,
-            361.0,
-            246.6
+            47.6,
+            251.8,
+            380.6,
+            268.2
           ],
           "nota": "legenda",
           "legenda": true
@@ -3255,10 +3425,10 @@
         {
           "dato": "pannello",
           "rect": [
-            24.6,
-            24.6,
-            299.8,
-            51.4
+            44.4,
+            46.3,
+            319.5,
+            73.1
           ],
           "nota": "legenda",
           "legenda": true
@@ -3266,10 +3436,10 @@
         {
           "dato": "anelli",
           "rect": [
-            24.6,
-            13.0,
-            271.0,
-            27.8
+            44.4,
+            34.7,
+            290.7,
+            49.5
           ],
           "nota": "legenda",
           "legenda": true
@@ -3277,10 +3447,10 @@
         {
           "dato": "tronchetti",
           "rect": [
-            24.6,
-            47.8,
-            292.6,
-            62.2
+            44.4,
+            69.5,
+            312.3,
+            83.9
           ],
           "nota": "legenda",
           "legenda": true
@@ -3290,6 +3460,10 @@
     "417": {
       "pdf": "schemi/26_417_Rio Gandino_S.pdf",
       "titolo": "Nodo 417 - Rio Gandino (vertice 26, tronco 4)",
+      "pagina": [
+        1191.0,
+        842.0
+      ],
       "dati": {
         "misuratore": "Codice misuratore di portata: W3304719000\nCodice quadro: W3304119000",
         "motore_mis": "Codice motore linea misuratore (attuatore elettrico): 6X00075943",
@@ -3304,170 +3478,170 @@
         {
           "dato": "misuratore",
           "rect": [
-            789.6,
-            572.4,
-            826.8,
-            609.2
+            809.1,
+            592.7,
+            846.3,
+            629.5
           ],
           "nota": "auto mis_plan"
         },
         {
           "dato": "misuratore",
           "rect": [
-            789.6,
-            116.0,
-            825.6,
-            155.2
+            809.2,
+            136.6,
+            845.1,
+            175.8
           ],
           "nota": "auto mis_sez"
         },
         {
           "dato": "motore_mis",
           "rect": [
-            916.8,
-            580.4,
-            939.6,
-            602.4
+            936.3,
+            600.7,
+            959.1,
+            622.7
           ],
           "nota": "auto mot_plan"
         },
         {
           "dato": "motore_scarico",
           "rect": [
-            638.0,
-            580.4,
-            660.8,
-            602.4
+            657.6,
+            600.7,
+            680.4,
+            622.7
           ],
           "nota": "auto mot_plan"
         },
         {
           "dato": "motore_scarico",
           "rect": [
-            622.8,
-            166.0,
-            658.8,
-            189.2
+            642.4,
+            186.6,
+            678.4,
+            209.8
           ],
           "nota": "auto mot_sez"
         },
         {
           "dato": "motore_mis",
           "rect": [
-            901.6,
-            166.0,
-            937.6,
-            189.2
+            921.1,
+            186.6,
+            957.1,
+            209.8
           ],
           "nota": "auto mot_sez"
         },
         {
           "dato": "quadro",
           "rect": [
-            786.6,
-            296.6,
-            824.6,
-            356.6
+            806.1,
+            317.1,
+            844.1,
+            377.1
           ],
           "nota": "auto tlc_sez"
         },
         {
           "dato": "pannello",
           "rect": [
-            752.6,
-            378.6,
-            858.6,
-            478.6
+            772.2,
+            399.1,
+            878.1,
+            499.0
           ],
           "nota": "auto pannello (sopra stazione)"
         },
         {
           "dato": "tronchetti",
           "rect": [
-            489.4,
-            139.0,
-            513.4,
-            211.0
+            509.0,
+            159.6,
+            533.0,
+            231.6
           ],
           "nota": "auto blocco B"
         },
         {
           "dato": "tronchetti",
           "rect": [
-            1042.6,
-            139.0,
-            1066.6,
-            211.0
+            1062.1,
+            159.6,
+            1086.1,
+            231.5
           ],
           "nota": "auto blocco B"
         },
         {
           "dato": "anelli",
           "rect": [
-            559.0,
-            191.8,
-            573.0,
-            289.0
+            578.6,
+            212.4,
+            592.6,
+            309.5
           ],
           "nota": "auto prolunga"
         },
         {
           "dato": "anelli",
           "rect": [
-            653.0,
-            191.4,
-            676.2,
-            289.4
+            672.6,
+            212.0,
+            695.8,
+            309.9
           ],
           "nota": "auto prolunga"
         },
         {
           "dato": "anelli",
           "rect": [
-            779.8,
-            191.8,
-            793.8,
-            289.0
+            799.3,
+            212.4,
+            813.3,
+            309.5
           ],
           "nota": "auto prolunga"
         },
         {
           "dato": "anelli",
           "rect": [
-            873.8,
-            191.8,
-            897.0,
-            289.4
+            893.3,
+            212.4,
+            916.5,
+            309.9
           ],
           "nota": "auto prolunga"
         },
         {
           "dato": "anelli",
           "rect": [
-            977.4,
-            191.8,
-            991.0,
-            289.0
+            996.9,
+            212.4,
+            1010.5,
+            309.5
           ],
           "nota": "auto prolunga"
         },
         {
           "dato": "passo_uomo",
           "rect": [
-            557.6,
-            288.0,
-            992.4,
-            300.0
+            577.2,
+            308.5,
+            1011.9,
+            320.5
           ],
           "nota": "auto soletta"
         },
         {
           "dato": "misuratore",
           "rect": [
-            28.6,
-            437.0,
-            282.6,
-            453.4
+            48.4,
+            457.5,
+            302.3,
+            473.9
           ],
           "nota": "legenda",
           "legenda": true
@@ -3475,10 +3649,10 @@
         {
           "dato": "passo_uomo",
           "rect": [
-            28.6,
-            320.2,
-            333.0,
-            351.0
+            48.4,
+            340.7,
+            352.7,
+            371.6
           ],
           "nota": "legenda",
           "legenda": true
@@ -3486,10 +3660,10 @@
         {
           "dato": "motore_mis",
           "rect": [
-            28.6,
-            275.8,
-            153.0,
-            292.2
+            48.4,
+            296.4,
+            172.7,
+            312.8
           ],
           "nota": "legenda",
           "legenda": true
@@ -3497,10 +3671,10 @@
         {
           "dato": "motore_scarico",
           "rect": [
-            28.6,
-            275.8,
-            153.0,
-            292.2
+            48.4,
+            296.4,
+            172.7,
+            312.8
           ],
           "nota": "legenda",
           "legenda": true
@@ -3508,10 +3682,10 @@
         {
           "dato": "quadro",
           "rect": [
-            28.6,
-            231.4,
-            361.8,
-            247.8
+            48.4,
+            252.0,
+            381.5,
+            268.4
           ],
           "nota": "legenda",
           "legenda": true
@@ -3519,10 +3693,10 @@
         {
           "dato": "pannello",
           "rect": [
-            25.4,
-            25.8,
-            300.6,
-            52.6
+            45.2,
+            46.5,
+            320.3,
+            73.4
           ],
           "nota": "legenda",
           "legenda": true
@@ -3530,10 +3704,10 @@
         {
           "dato": "anelli",
           "rect": [
-            25.4,
-            14.2,
-            271.8,
-            29.0
+            45.2,
+            35.0,
+            291.5,
+            49.8
           ],
           "nota": "legenda",
           "legenda": true
@@ -3541,10 +3715,10 @@
         {
           "dato": "tronchetti",
           "rect": [
-            25.4,
-            49.0,
-            293.4,
-            63.4
+            45.2,
+            69.7,
+            313.1,
+            84.1
           ],
           "nota": "legenda",
           "legenda": true
@@ -3554,6 +3728,10 @@
     "420": {
       "pdf": "schemi/24_420_Locatelli_D.pdf",
       "titolo": "Nodo 420 - Locatelli (vertice 24, tronco 4)",
+      "pagina": [
+        1190.0,
+        842.0
+      ],
       "dati": {
         "misuratore": "Codice misuratore di portata: W3304419000\nCodice quadro: W4030519000",
         "motore": "Codice motore (attuatore elettrico): 6X00075944",
@@ -3567,110 +3745,110 @@
         {
           "dato": "misuratore",
           "rect": [
-            798.0,
-            564.0,
-            835.2,
-            600.8
+            817.5,
+            585.3,
+            854.7,
+            622.1
           ],
           "nota": "auto mis_plan"
         },
         {
           "dato": "misuratore",
           "rect": [
-            796.8,
-            110.8,
-            832.8,
-            150.0
+            816.3,
+            132.4,
+            852.3,
+            171.6
           ],
           "nota": "auto mis_sez"
         },
         {
           "dato": "motore",
           "rect": [
-            685.2,
-            572.0,
-            708.0,
-            594.0
+            704.7,
+            593.3,
+            727.5,
+            615.3
           ],
           "nota": "auto mot_plan"
         },
         {
           "dato": "motore",
           "rect": [
-            687.2,
-            160.8,
-            723.2,
-            184.0
+            706.7,
+            182.4,
+            742.7,
+            205.6
           ],
           "nota": "auto mot_sez"
         },
         {
           "dato": "quadro",
           "rect": [
-            797.4,
-            223.4,
-            835.4,
-            283.4
+            816.9,
+            244.9,
+            854.9,
+            304.9
           ],
           "nota": "auto tlc_sez"
         },
         {
           "dato": "pannello",
           "rect": [
-            811.8,
-            343.0,
-            829.8,
-            361.0
+            831.3,
+            364.5,
+            849.3,
+            382.4
           ],
           "nota": "auto richiamo C"
         },
         {
           "dato": "pannello",
           "rect": [
-            763.4,
-            305.4,
-            869.4,
-            405.4
+            782.9,
+            326.9,
+            888.9,
+            426.8
           ],
           "nota": "auto pannello (sopra stazione)"
         },
         {
           "dato": "tronchetti",
           "rect": [
-            552.2,
-            133.8,
-            576.2,
-            205.8
+            571.8,
+            155.4,
+            595.8,
+            227.4
           ],
           "nota": "auto blocco B"
         },
         {
           "dato": "tronchetti",
           "rect": [
-            552.6,
-            601.8,
-            567.4,
-            616.6
+            572.2,
+            623.1,
+            587.0,
+            637.9
           ],
           "nota": "auto richiamo B"
         },
         {
           "dato": "anelli",
           "rect": [
-            733.0,
-            186.6,
-            748.2,
-            238.6
+            752.5,
+            208.2,
+            767.7,
+            260.1
           ],
           "nota": "auto prolunga"
         },
         {
           "dato": "misuratore",
           "rect": [
-            27.8,
-            435.8,
-            281.8,
-            452.2
+            47.6,
+            457.3,
+            301.5,
+            473.7
           ],
           "nota": "legenda",
           "legenda": true
@@ -3678,10 +3856,10 @@
         {
           "dato": "passo_uomo",
           "rect": [
-            27.8,
-            318.6,
-            332.2,
-            349.4
+            47.6,
+            340.1,
+            351.9,
+            370.9
           ],
           "nota": "legenda",
           "legenda": true
@@ -3689,10 +3867,10 @@
         {
           "dato": "motore",
           "rect": [
-            27.8,
-            274.6,
-            152.2,
-            291.0
+            47.6,
+            296.2,
+            171.9,
+            312.6
           ],
           "nota": "legenda",
           "legenda": true
@@ -3700,10 +3878,10 @@
         {
           "dato": "quadro",
           "rect": [
-            27.8,
-            229.8,
-            361.0,
-            246.2
+            47.6,
+            251.4,
+            380.6,
+            267.8
           ],
           "nota": "legenda",
           "legenda": true
@@ -3711,10 +3889,10 @@
         {
           "dato": "pannello",
           "rect": [
-            24.6,
-            24.6,
-            299.8,
-            51.4
+            44.4,
+            46.3,
+            319.5,
+            73.1
           ],
           "nota": "legenda",
           "legenda": true
@@ -3722,10 +3900,10 @@
         {
           "dato": "anelli",
           "rect": [
-            24.6,
-            12.6,
-            271.0,
-            27.4
+            44.4,
+            34.3,
+            290.7,
+            49.2
           ],
           "nota": "legenda",
           "legenda": true
@@ -3733,10 +3911,10 @@
         {
           "dato": "tronchetti",
           "rect": [
-            24.6,
-            47.8,
-            292.6,
-            62.2
+            44.4,
+            69.5,
+            312.3,
+            83.9
           ],
           "nota": "legenda",
           "legenda": true
@@ -3746,6 +3924,10 @@
     "505": {
       "pdf": "schemi/27_505_Molinazzo_D.pdf",
       "titolo": "Nodo 505 - Molinazzo (vertice 27, tronco 5)",
+      "pagina": [
+        1190.0,
+        842.0
+      ],
       "dati": {
         "misuratore": "Codice misuratore di portata: W3305119000\nCodice quadro: W3304A19000",
         "motore": "Codice motore (attuatore elettrico): 6X00075271",
@@ -3759,100 +3941,100 @@
         {
           "dato": "misuratore",
           "rect": [
-            794.0,
-            660.8,
-            831.2,
-            697.6
+            813.5,
+            681.0,
+            850.7,
+            717.8
           ],
           "nota": "auto mis_plan"
         },
         {
           "dato": "misuratore",
           "rect": [
-            792.8,
-            118.0,
-            828.8,
-            157.2
+            812.3,
+            138.6,
+            848.3,
+            177.8
           ],
           "nota": "auto mis_sez"
         },
         {
           "dato": "motore",
           "rect": [
-            681.6,
-            668.8,
-            704.4,
-            690.8
+            701.1,
+            689.0,
+            723.9,
+            711.0
           ],
           "nota": "auto mot_plan"
         },
         {
           "dato": "motore",
           "rect": [
-            683.6,
-            168.0,
-            719.6,
-            191.2
+            703.1,
+            188.6,
+            739.1,
+            211.8
           ],
           "nota": "auto mot_sez"
         },
         {
           "dato": "quadro",
           "rect": [
-            793.4,
-            259.8,
-            831.4,
-            319.8
+            812.9,
+            280.3,
+            850.9,
+            340.3
           ],
           "nota": "auto tlc_sez"
         },
         {
           "dato": "pannello",
           "rect": [
-            811.8,
-            382.6,
-            829.8,
-            400.6
+            831.3,
+            403.0,
+            849.3,
+            421.0
           ],
           "nota": "auto richiamo C"
         },
         {
           "dato": "pannello",
           "rect": [
-            759.4,
-            341.8,
-            865.4,
-            441.8
+            778.9,
+            362.2,
+            884.9,
+            462.2
           ],
           "nota": "auto pannello (sopra stazione)"
         },
         {
           "dato": "tronchetti",
           "rect": [
-            611.0,
-            141.0,
-            635.0,
-            213.0
+            630.6,
+            161.6,
+            654.5,
+            233.6
           ],
           "nota": "auto blocco B"
         },
         {
           "dato": "anelli",
           "rect": [
-            836.6,
-            200.2,
-            850.2,
-            251.4
+            856.1,
+            220.8,
+            869.7,
+            271.9
           ],
           "nota": "auto prolunga"
         },
         {
           "dato": "misuratore",
           "rect": [
-            27.8,
-            437.4,
-            281.8,
-            453.8
+            47.6,
+            457.9,
+            301.5,
+            474.3
           ],
           "nota": "legenda",
           "legenda": true
@@ -3860,10 +4042,10 @@
         {
           "dato": "passo_uomo",
           "rect": [
-            27.8,
-            320.2,
-            332.2,
-            351.0
+            47.6,
+            340.7,
+            351.9,
+            371.6
           ],
           "nota": "legenda",
           "legenda": true
@@ -3871,10 +4053,10 @@
         {
           "dato": "motore",
           "rect": [
-            27.8,
-            276.2,
-            152.2,
-            292.6
+            47.6,
+            296.8,
+            171.9,
+            313.2
           ],
           "nota": "legenda",
           "legenda": true
@@ -3882,10 +4064,10 @@
         {
           "dato": "quadro",
           "rect": [
-            27.8,
-            231.4,
-            361.0,
-            247.8
+            47.6,
+            252.0,
+            380.6,
+            268.4
           ],
           "nota": "legenda",
           "legenda": true
@@ -3893,10 +4075,10 @@
         {
           "dato": "pannello",
           "rect": [
-            24.6,
-            26.2,
-            299.8,
-            53.0
+            44.4,
+            47.0,
+            319.5,
+            73.8
           ],
           "nota": "legenda",
           "legenda": true
@@ -3904,10 +4086,10 @@
         {
           "dato": "anelli",
           "rect": [
-            24.6,
-            14.6,
-            271.0,
-            29.4
+            44.4,
+            35.4,
+            290.7,
+            50.2
           ],
           "nota": "legenda",
           "legenda": true
@@ -3915,10 +4097,10 @@
         {
           "dato": "tronchetti",
           "rect": [
-            24.6,
-            49.4,
-            292.6,
-            63.8
+            44.4,
+            70.1,
+            312.3,
+            84.6
           ],
           "nota": "legenda",
           "legenda": true
@@ -3928,6 +4110,10 @@
     "509": {
       "pdf": "schemi/28_509_Rio Cremasco_D.pdf",
       "titolo": "Nodo 509 - Rio Cremasco (vertice 28, tronco 5)",
+      "pagina": [
+        1190.0,
+        842.0
+      ],
       "dati": {
         "misuratore": "Codice misuratore di portata: W3304A19000\nCodice quadro: W4030319000",
         "motore": "Codice motore (attuatore elettrico): 6X00077523",
@@ -3941,130 +4127,130 @@
         {
           "dato": "misuratore",
           "rect": [
-            760.4,
-            567.2,
-            797.6,
-            604.0
+            779.9,
+            587.5,
+            817.1,
+            624.3
           ],
           "nota": "auto mis_plan"
         },
         {
           "dato": "misuratore",
           "rect": [
-            761.6,
-            112.4,
-            797.6,
-            151.6
+            781.1,
+            133.0,
+            817.1,
+            172.2
           ],
           "nota": "auto mis_sez"
         },
         {
           "dato": "motore",
           "rect": [
-            647.6,
-            575.2,
-            670.4,
-            597.2
+            667.1,
+            595.6,
+            689.9,
+            617.5
           ],
           "nota": "auto mot_plan"
         },
         {
           "dato": "motore",
           "rect": [
-            649.6,
-            162.8,
-            685.6,
-            186.0
+            669.1,
+            183.4,
+            705.1,
+            206.6
           ],
           "nota": "auto mot_sez"
         },
         {
           "dato": "quadro",
           "rect": [
-            759.4,
-            613.0,
-            799.4,
-            631.0
+            778.9,
+            633.3,
+            818.9,
+            651.3
           ],
           "nota": "auto tlc_plan"
         },
         {
           "dato": "quadro",
           "rect": [
-            759.4,
-            324.6,
-            797.4,
-            384.6
+            778.9,
+            345.1,
+            816.9,
+            405.1
           ],
           "nota": "auto tlc_sez"
         },
         {
           "dato": "pannello",
           "rect": [
-            725.4,
-            406.6,
-            831.4,
-            506.6
+            744.9,
+            427.0,
+            850.8,
+            527.0
           ],
           "nota": "auto pannello (sopra stazione)"
         },
         {
           "dato": "tronchetti",
           "rect": [
-            577.0,
-            135.8,
-            601.0,
-            207.8
+            596.6,
+            156.4,
+            620.5,
+            228.4
           ],
           "nota": "auto blocco B"
         },
         {
           "dato": "tronchetti",
           "rect": [
-            556.2,
-            191.4,
-            571.0,
-            206.2
+            575.8,
+            212.0,
+            590.6,
+            226.8
           ],
           "nota": "auto richiamo B"
         },
         {
           "dato": "anelli",
           "rect": [
-            604.6,
-            196.6,
-            619.0,
-            316.6
+            624.1,
+            217.2,
+            638.5,
+            337.1
           ],
           "nota": "auto prolunga"
         },
         {
           "dato": "anelli",
           "rect": [
-            802.2,
-            196.6,
-            816.6,
-            316.6
+            821.7,
+            217.2,
+            836.1,
+            337.1
           ],
           "nota": "auto prolunga"
         },
         {
           "dato": "passo_uomo",
           "rect": [
-            603.2,
-            315.6,
-            818.0,
-            327.6
+            622.7,
+            336.1,
+            837.5,
+            348.1
           ],
           "nota": "auto soletta"
         },
         {
           "dato": "misuratore",
           "rect": [
-            27.8,
-            437.4,
-            281.8,
-            453.8
+            47.6,
+            457.9,
+            301.5,
+            474.3
           ],
           "nota": "legenda",
           "legenda": true
@@ -4072,10 +4258,10 @@
         {
           "dato": "passo_uomo",
           "rect": [
-            27.8,
-            320.2,
-            332.2,
-            351.0
+            47.6,
+            340.7,
+            351.8,
+            371.6
           ],
           "nota": "legenda",
           "legenda": true
@@ -4083,10 +4269,10 @@
         {
           "dato": "motore",
           "rect": [
-            27.8,
-            275.8,
-            152.2,
-            292.2
+            47.6,
+            296.4,
+            171.9,
+            312.8
           ],
           "nota": "legenda",
           "legenda": true
@@ -4094,10 +4280,10 @@
         {
           "dato": "quadro",
           "rect": [
-            27.8,
-            231.4,
-            361.0,
-            247.8
+            47.6,
+            252.0,
+            380.6,
+            268.4
           ],
           "nota": "legenda",
           "legenda": true
@@ -4105,10 +4291,10 @@
         {
           "dato": "pannello",
           "rect": [
-            24.6,
-            25.8,
-            299.8,
-            52.6
+            44.4,
+            46.5,
+            319.5,
+            73.3
           ],
           "nota": "legenda",
           "legenda": true
@@ -4116,10 +4302,10 @@
         {
           "dato": "anelli",
           "rect": [
-            24.6,
-            14.2,
-            271.0,
-            29.0
+            44.4,
+            34.9,
+            290.7,
+            49.8
           ],
           "nota": "legenda",
           "legenda": true
@@ -4127,10 +4313,10 @@
         {
           "dato": "tronchetti",
           "rect": [
-            24.6,
-            49.0,
-            292.6,
-            63.4
+            44.4,
+            69.7,
+            312.3,
+            84.1
           ],
           "nota": "legenda",
           "legenda": true
@@ -4140,6 +4326,10 @@
     "510": {
       "pdf": "schemi/29_510_Rio Gandore_S.pdf",
       "titolo": "Nodo 510 - scarico Gandore (vertice 29, tronco 5)",
+      "pagina": [
+        1191.0,
+        842.0
+      ],
       "dati": {
         "misuratore": "Codice misuratore di portata: W3304B19000\nCodice quadro: W3304E19000",
         "motore_mis": "Codice motore linea misuratore (attuatore elettrico): 6X00077527",
@@ -4154,150 +4344,150 @@
         {
           "dato": "misuratore",
           "rect": [
-            786.4,
-            637.6,
-            823.6,
-            674.4
+            805.9,
+            657.9,
+            843.1,
+            694.7
           ],
           "nota": "auto mis_plan"
         },
         {
           "dato": "misuratore",
           "rect": [
-            787.6,
-            117.6,
-            823.6,
-            156.8
+            807.1,
+            138.2,
+            843.1,
+            177.4
           ],
           "nota": "auto mis_sez"
         },
         {
           "dato": "motore_scarico",
           "rect": [
-            570.0,
-            167.6,
-            606.0,
-            190.8
+            589.6,
+            188.2,
+            625.6,
+            211.4
           ],
           "nota": "auto mot_sez"
         },
         {
           "dato": "motore_mis",
           "rect": [
-            897.2,
-            167.6,
-            933.2,
-            190.8
+            916.6,
+            188.1,
+            952.6,
+            211.3
           ],
           "nota": "auto mot_sez"
         },
         {
           "dato": "quadro",
           "rect": [
-            785.4,
-            298.6,
-            823.4,
-            358.6
+            804.9,
+            319.1,
+            842.9,
+            379.0
           ],
           "nota": "auto tlc_sez"
         },
         {
           "dato": "pannello",
           "rect": [
-            751.4,
-            380.6,
-            857.4,
-            480.6
+            770.9,
+            401.0,
+            876.9,
+            501.0
           ],
           "nota": "auto pannello (sopra stazione)"
         },
         {
           "dato": "tronchetti",
           "rect": [
-            490.6,
-            140.6,
-            514.6,
-            212.6
+            510.2,
+            161.2,
+            534.2,
+            233.1
           ],
           "nota": "auto blocco B"
         },
         {
           "dato": "tronchetti",
           "rect": [
-            984.6,
-            140.6,
-            1008.6,
-            212.6
+            1004.0,
+            161.1,
+            1028.0,
+            233.1
           ],
           "nota": "auto blocco B"
         },
         {
           "dato": "tronchetti",
           "rect": [
-            467.0,
-            194.2,
-            481.8,
-            209.0
+            486.6,
+            214.8,
+            501.4,
+            229.6
           ],
           "nota": "auto richiamo B"
         },
         {
           "dato": "anelli",
           "rect": [
-            854.6,
-            193.0,
-            877.8,
-            291.4
+            874.1,
+            213.5,
+            897.3,
+            311.9
           ],
           "nota": "auto prolunga"
         },
         {
           "dato": "anelli",
           "rect": [
-            958.2,
-            193.4,
-            971.8,
-            291.4
+            977.6,
+            213.9,
+            991.2,
+            311.9
           ],
           "nota": "auto prolunga"
         },
         {
           "dato": "anelli",
           "rect": [
-            606.2,
-            193.4,
-            620.2,
-            291.0
+            625.8,
+            213.9,
+            639.8,
+            311.5
           ],
           "nota": "auto prolunga"
         },
         {
           "dato": "anelli",
           "rect": [
-            657.4,
-            193.4,
-            671.4,
-            291.0
+            676.9,
+            213.9,
+            690.9,
+            311.5
           ],
           "nota": "auto prolunga"
         },
         {
           "dato": "passo_uomo",
           "rect": [
-            604.8,
-            290.2,
-            973.2,
-            302.2
+            624.4,
+            310.7,
+            992.6,
+            322.7
           ],
           "nota": "auto soletta"
         },
         {
           "dato": "misuratore",
           "rect": [
-            28.6,
-            437.0,
-            282.6,
-            453.4
+            48.4,
+            457.4,
+            302.3,
+            473.9
           ],
           "nota": "legenda",
           "legenda": true
@@ -4305,10 +4495,10 @@
         {
           "dato": "passo_uomo",
           "rect": [
-            28.6,
-            319.8,
-            333.0,
-            350.6
+            48.4,
+            340.3,
+            352.7,
+            371.1
           ],
           "nota": "legenda",
           "legenda": true
@@ -4316,10 +4506,10 @@
         {
           "dato": "motore_mis",
           "rect": [
-            28.6,
-            275.8,
-            153.0,
-            292.2
+            48.4,
+            296.3,
+            172.7,
+            312.7
           ],
           "nota": "legenda",
           "legenda": true
@@ -4327,10 +4517,10 @@
         {
           "dato": "motore_scarico",
           "rect": [
-            28.6,
-            275.8,
-            153.0,
-            292.2
+            48.4,
+            296.3,
+            172.7,
+            312.7
           ],
           "nota": "legenda",
           "legenda": true
@@ -4338,10 +4528,10 @@
         {
           "dato": "quadro",
           "rect": [
-            28.6,
-            231.0,
-            361.8,
-            247.4
+            48.4,
+            251.5,
+            381.5,
+            268.0
           ],
           "nota": "legenda",
           "legenda": true
@@ -4349,10 +4539,10 @@
         {
           "dato": "pannello",
           "rect": [
-            25.4,
-            25.8,
-            300.6,
-            52.6
+            45.2,
+            46.5,
+            320.3,
+            73.3
           ],
           "nota": "legenda",
           "legenda": true
@@ -4360,10 +4550,10 @@
         {
           "dato": "anelli",
           "rect": [
-            25.4,
-            13.8,
-            271.8,
-            28.6
+            45.2,
+            34.5,
+            291.5,
+            49.3
           ],
           "nota": "legenda",
           "legenda": true
@@ -4371,10 +4561,10 @@
         {
           "dato": "tronchetti",
           "rect": [
-            25.4,
-            49.0,
-            293.4,
-            63.4
+            45.2,
+            69.7,
+            313.1,
+            84.1
           ],
           "nota": "legenda",
           "legenda": true
@@ -4384,6 +4574,10 @@
     "512": {
       "pdf": "schemi/30_512_Rio Agazzino_D.pdf",
       "titolo": "Nodo 512 - Rio Agazzino (vertice 30, tronco 5)",
+      "pagina": [
+        1191.0,
+        842.0
+      ],
       "dati": {
         "misuratore": "Codice misuratore di portata: W4030319000\nCodice quadro: W3305019000",
         "motore": "Codice motore (attuatore elettrico): 6X00075274 (NOTA: ROTTO IL VOLANTINO)",
@@ -4397,140 +4591,140 @@
         {
           "dato": "misuratore",
           "rect": [
-            777.2,
-            560.8,
-            814.4,
-            597.6
+            797.7,
+            582.2,
+            834.9,
+            619.0
           ],
           "nota": "auto mis_plan"
         },
         {
           "dato": "misuratore",
           "rect": [
-            778.4,
-            124.8,
-            814.4,
-            164.0
+            798.9,
+            146.4,
+            834.9,
+            185.6
           ],
           "nota": "auto mis_sez"
         },
         {
           "dato": "motore",
           "rect": [
-            664.4,
-            568.8,
-            687.2,
-            590.8
+            684.9,
+            590.2,
+            707.7,
+            612.2
           ],
           "nota": "auto mot_plan"
         },
         {
           "dato": "motore",
           "rect": [
-            666.4,
-            174.8,
-            702.4,
-            198.0
+            686.9,
+            196.4,
+            722.9,
+            219.6
           ],
           "nota": "auto mot_sez"
         },
         {
           "dato": "quadro",
           "rect": [
-            776.2,
-            606.6,
-            816.2,
-            624.6
+            796.7,
+            628.0,
+            836.7,
+            646.0
           ],
           "nota": "auto tlc_plan"
         },
         {
           "dato": "quadro",
           "rect": [
-            776.2,
-            280.2,
-            814.2,
-            340.2
+            796.7,
+            301.7,
+            834.7,
+            361.7
           ],
           "nota": "auto tlc_sez"
         },
         {
           "dato": "pannello",
           "rect": [
-            811.4,
-            400.6,
-            829.4,
-            418.6
+            831.9,
+            422.1,
+            849.8,
+            440.1
           ],
           "nota": "auto richiamo C"
         },
         {
           "dato": "pannello",
           "rect": [
-            742.2,
-            362.2,
-            848.2,
-            462.2
+            762.7,
+            383.7,
+            868.6,
+            483.6
           ],
           "nota": "auto pannello (sopra stazione)"
         },
         {
           "dato": "tronchetti",
           "rect": [
-            593.8,
-            147.8,
-            617.8,
-            219.8
+            614.3,
+            169.4,
+            638.3,
+            241.4
           ],
           "nota": "auto blocco B"
         },
         {
           "dato": "anelli",
           "rect": [
-            639.0,
-            199.4,
-            652.2,
-            272.6
+            659.5,
+            221.0,
+            672.7,
+            294.1
           ],
           "nota": "auto prolunga"
         },
         {
           "dato": "anelli",
           "rect": [
-            733.0,
-            198.6,
-            755.4,
-            273.0
+            753.5,
+            220.2,
+            775.9,
+            294.5
           ],
           "nota": "auto prolunga"
         },
         {
           "dato": "anelli",
           "rect": [
-            836.6,
-            200.6,
-            849.8,
-            272.2
+            857.0,
+            222.2,
+            870.2,
+            293.7
           ],
           "nota": "auto prolunga"
         },
         {
           "dato": "passo_uomo",
           "rect": [
-            637.6,
-            271.6,
-            851.2,
-            283.6
+            658.1,
+            293.1,
+            871.6,
+            305.1
           ],
           "nota": "auto soletta"
         },
         {
           "dato": "misuratore",
           "rect": [
-            27.8,
-            435.8,
-            281.8,
-            452.2
+            48.6,
+            457.3,
+            302.5,
+            473.7
           ],
           "nota": "legenda",
           "legenda": true
@@ -4538,10 +4732,10 @@
         {
           "dato": "passo_uomo",
           "rect": [
-            27.8,
-            318.6,
-            332.2,
-            349.4
+            48.6,
+            340.1,
+            352.8,
+            370.9
           ],
           "nota": "legenda",
           "legenda": true
@@ -4549,10 +4743,10 @@
         {
           "dato": "motore",
           "rect": [
-            27.8,
-            274.6,
-            152.2,
-            291.0
+            48.6,
+            296.2,
+            172.9,
+            312.5
           ],
           "nota": "legenda",
           "legenda": true
@@ -4560,10 +4754,10 @@
         {
           "dato": "quadro",
           "rect": [
-            27.8,
-            229.8,
-            361.0,
-            246.2
+            48.6,
+            251.4,
+            381.6,
+            267.8
           ],
           "nota": "legenda",
           "legenda": true
@@ -4571,10 +4765,10 @@
         {
           "dato": "pannello",
           "rect": [
-            24.6,
-            24.6,
-            299.8,
-            51.4
+            45.4,
+            46.3,
+            320.5,
+            73.1
           ],
           "nota": "legenda",
           "legenda": true
@@ -4582,10 +4776,10 @@
         {
           "dato": "anelli",
           "rect": [
-            24.6,
-            12.6,
-            271.0,
-            27.4
+            45.4,
+            34.3,
+            291.7,
+            49.1
           ],
           "nota": "legenda",
           "legenda": true
@@ -4593,10 +4787,10 @@
         {
           "dato": "tronchetti",
           "rect": [
-            24.6,
-            47.8,
-            292.6,
-            62.2
+            45.4,
+            69.5,
+            313.3,
+            83.9
           ],
           "nota": "legenda",
           "legenda": true
@@ -4606,6 +4800,10 @@
     "516": {
       "pdf": "schemi/31_516_Gerbido_D.pdf",
       "titolo": "Nodo 516 - Loc. Gerbido (vertice 31, tronco 5)",
+      "pagina": [
+        1191.0,
+        841.0
+      ],
       "dati": {
         "misuratore": "Codice misuratore di portata: W4030F19000\nCodice quadro: W3305119000",
         "motore": "Codice motore (attuatore elettrico): 6X00075276",
@@ -4619,120 +4817,120 @@
         {
           "dato": "misuratore",
           "rect": [
-            778.8,
-            568.8,
-            816.0,
-            605.6
+            799.3,
+            588.2,
+            836.5,
+            624.9
           ],
           "nota": "auto mis_plan"
         },
         {
           "dato": "misuratore",
           "rect": [
-            780.0,
-            125.2,
-            816.0,
-            164.4
+            800.5,
+            144.9,
+            836.5,
+            184.1
           ],
           "nota": "auto mis_sez"
         },
         {
           "dato": "motore",
           "rect": [
-            666.0,
-            576.8,
-            688.8,
-            598.8
+            686.5,
+            596.1,
+            709.3,
+            618.1
           ],
           "nota": "auto mot_plan"
         },
         {
           "dato": "motore",
           "rect": [
-            668.0,
-            175.2,
-            704.0,
-            198.4
+            688.5,
+            194.9,
+            724.5,
+            218.1
           ],
           "nota": "auto mot_sez"
         },
         {
           "dato": "quadro",
           "rect": [
-            777.8,
-            257.0,
-            815.8,
-            317.0
+            798.3,
+            276.6,
+            836.3,
+            336.6
           ],
           "nota": "auto tlc_sez"
         },
         {
           "dato": "pannello",
           "rect": [
-            811.8,
-            377.8,
-            829.8,
-            395.8
+            832.3,
+            397.3,
+            850.3,
+            415.3
           ],
           "nota": "auto richiamo C"
         },
         {
           "dato": "pannello",
           "rect": [
-            743.8,
-            339.0,
-            849.8,
-            439.0
+            764.3,
+            358.6,
+            870.3,
+            458.5
           ],
           "nota": "auto pannello (sopra stazione)"
         },
         {
           "dato": "tronchetti",
           "rect": [
-            595.4,
-            148.2,
-            619.4,
-            220.2
+            616.0,
+            167.9,
+            639.9,
+            239.8
           ],
           "nota": "auto blocco B"
         },
         {
           "dato": "anelli",
           "rect": [
-            733.0,
-            198.2,
-            755.8,
-            249.4
+            753.5,
+            217.9,
+            776.3,
+            269.0
           ],
           "nota": "auto prolunga"
         },
         {
           "dato": "anelli",
           "rect": [
-            639.0,
-            197.8,
-            652.6,
-            247.8
+            659.5,
+            217.5,
+            673.1,
+            267.4
           ],
           "nota": "auto prolunga"
         },
         {
           "dato": "passo_uomo",
           "rect": [
-            637.6,
-            247.6,
-            757.2,
-            259.6
+            658.1,
+            267.2,
+            777.7,
+            279.2
           ],
           "nota": "auto soletta"
         },
         {
           "dato": "misuratore",
           "rect": [
-            27.8,
-            437.4,
-            281.8,
-            453.8
+            48.6,
+            456.8,
+            302.5,
+            473.2
           ],
           "nota": "legenda",
           "legenda": true
@@ -4740,10 +4938,10 @@
         {
           "dato": "passo_uomo",
           "rect": [
-            27.8,
-            320.2,
-            332.2,
-            351.0
+            48.6,
+            339.8,
+            352.9,
+            370.5
           ],
           "nota": "legenda",
           "legenda": true
@@ -4751,10 +4949,10 @@
         {
           "dato": "motore",
           "rect": [
-            27.8,
-            276.2,
-            152.2,
-            292.6
+            48.6,
+            295.8,
+            172.9,
+            312.2
           ],
           "nota": "legenda",
           "legenda": true
@@ -4762,10 +4960,10 @@
         {
           "dato": "quadro",
           "rect": [
-            27.8,
-            231.4,
-            361.0,
-            247.8
+            48.6,
+            251.0,
+            381.6,
+            267.4
           ],
           "nota": "legenda",
           "legenda": true
@@ -4773,10 +4971,10 @@
         {
           "dato": "pannello",
           "rect": [
-            24.6,
-            26.2,
-            299.8,
-            53.0
+            45.4,
+            46.0,
+            320.5,
+            72.8
           ],
           "nota": "legenda",
           "legenda": true
@@ -4784,10 +4982,10 @@
         {
           "dato": "anelli",
           "rect": [
-            24.6,
-            14.6,
-            271.0,
-            29.4
+            45.4,
+            34.4,
+            291.7,
+            49.2
           ],
           "nota": "legenda",
           "legenda": true
@@ -4795,10 +4993,10 @@
         {
           "dato": "tronchetti",
           "rect": [
-            24.6,
-            49.4,
-            292.6,
-            63.8
+            45.4,
+            69.2,
+            313.3,
+            83.6
           ],
           "nota": "legenda",
           "legenda": true
@@ -4808,6 +5006,10 @@
     "518": {
       "pdf": "schemi/32_518_Rio Borla_D.pdf",
       "titolo": "Nodo 518 - Rio Borla (vertice 32, tronco 5)",
+      "pagina": [
+        1191.0,
+        842.0
+      ],
       "dati": {
         "misuratore": "Codice misuratore di portata: W4030D19000\nCodice quadro: W3304619000",
         "motore": "Codice motore (attuatore elettrico): 6X00075275",
@@ -4821,130 +5023,130 @@
         {
           "dato": "misuratore",
           "rect": [
-            792.0,
-            568.4,
-            829.2,
-            605.2
+            812.5,
+            588.7,
+            849.7,
+            625.5
           ],
           "nota": "auto mis_plan"
         },
         {
           "dato": "misuratore",
           "rect": [
-            790.4,
-            123.6,
-            826.4,
-            162.8
+            810.9,
+            144.2,
+            846.9,
+            183.3
           ],
           "nota": "auto mis_sez"
         },
         {
           "dato": "motore",
           "rect": [
-            678.8,
-            576.4,
-            701.6,
-            598.4
+            699.3,
+            596.7,
+            722.1,
+            618.7
           ],
           "nota": "auto mot_plan"
         },
         {
           "dato": "motore",
           "rect": [
-            681.2,
-            174.0,
-            717.2,
-            197.2
+            701.7,
+            194.5,
+            737.7,
+            217.7
           ],
           "nota": "auto mot_sez"
         },
         {
           "dato": "quadro",
           "rect": [
-            791.0,
-            614.2,
-            831.0,
-            632.2
+            811.5,
+            634.5,
+            851.5,
+            652.4
           ],
           "nota": "auto tlc_plan"
         },
         {
           "dato": "quadro",
           "rect": [
-            791.0,
-            262.6,
-            829.0,
-            322.6
+            811.5,
+            283.1,
+            849.5,
+            343.0
           ],
           "nota": "auto tlc_sez"
         },
         {
           "dato": "pannello",
           "rect": [
-            813.0,
-            388.2,
-            831.0,
-            406.2
+            833.5,
+            408.6,
+            851.5,
+            426.6
           ],
           "nota": "auto richiamo C"
         },
         {
           "dato": "pannello",
           "rect": [
-            757.0,
-            344.6,
-            863.0,
-            444.6
+            777.5,
+            365.0,
+            883.5,
+            465.0
           ],
           "nota": "auto pannello (sopra stazione)"
         },
         {
           "dato": "tronchetti",
           "rect": [
-            608.2,
-            146.6,
-            632.2,
-            218.6
+            628.7,
+            167.2,
+            652.7,
+            239.1
           ],
           "nota": "auto blocco B"
         },
         {
           "dato": "anelli",
           "rect": [
-            639.0,
-            203.8,
-            652.2,
-            254.6
+            659.5,
+            224.3,
+            672.7,
+            275.1
           ],
           "nota": "auto prolunga"
         },
         {
           "dato": "anelli",
           "rect": [
-            836.2,
-            203.4,
-            849.8,
-            254.6
+            856.7,
+            223.9,
+            870.3,
+            275.1
           ],
           "nota": "auto prolunga"
         },
         {
           "dato": "passo_uomo",
           "rect": [
-            637.6,
-            253.6,
-            851.2,
-            265.6
+            658.1,
+            274.1,
+            871.7,
+            286.1
           ],
           "nota": "auto soletta"
         },
         {
           "dato": "misuratore",
           "rect": [
-            27.8,
-            437.4,
-            281.8,
-            453.8
+            48.6,
+            457.8,
+            302.5,
+            474.2
           ],
           "nota": "legenda",
           "legenda": true
@@ -4952,10 +5154,10 @@
         {
           "dato": "passo_uomo",
           "rect": [
-            27.8,
-            320.2,
-            332.2,
-            351.0
+            48.6,
+            340.7,
+            352.9,
+            371.5
           ],
           "nota": "legenda",
           "legenda": true
@@ -4963,10 +5165,10 @@
         {
           "dato": "motore",
           "rect": [
-            27.8,
-            276.2,
-            152.2,
-            292.6
+            48.6,
+            296.7,
+            172.9,
+            313.1
           ],
           "nota": "legenda",
           "legenda": true
@@ -4974,10 +5176,10 @@
         {
           "dato": "quadro",
           "rect": [
-            27.8,
-            231.4,
-            361.0,
-            247.8
+            48.6,
+            251.9,
+            381.6,
+            268.4
           ],
           "nota": "legenda",
           "legenda": true
@@ -4985,10 +5187,10 @@
         {
           "dato": "pannello",
           "rect": [
-            24.6,
-            26.2,
-            299.8,
-            53.0
+            45.4,
+            46.9,
+            320.5,
+            73.7
           ],
           "nota": "legenda",
           "legenda": true
@@ -4996,10 +5198,10 @@
         {
           "dato": "anelli",
           "rect": [
-            24.6,
-            14.2,
-            271.0,
-            29.0
+            45.4,
+            34.9,
+            291.7,
+            49.7
           ],
           "nota": "legenda",
           "legenda": true
@@ -5007,10 +5209,10 @@
         {
           "dato": "tronchetti",
           "rect": [
-            24.6,
-            49.4,
-            292.6,
-            63.8
+            45.4,
+            70.1,
+            313.3,
+            84.5
           ],
           "nota": "legenda",
           "legenda": true
@@ -5020,6 +5222,10 @@
     "519": {
       "pdf": "schemi/33_519_Rossi_D.pdf",
       "titolo": "Nodo 519 - Rossi (vertice 33, tronco 5)",
+      "pagina": [
+        1191.0,
+        842.0
+      ],
       "dati": {
         "misuratore": "Codice misuratore di portata: W4030519000\nCodice quadro: W4030619000",
         "motore": "Codice motore (attuatore elettrico): 6X00075273",
@@ -5033,140 +5239,140 @@
         {
           "dato": "misuratore",
           "rect": [
-            764.0,
-            576.0,
-            801.2,
-            612.8
+            784.5,
+            596.3,
+            821.7,
+            633.1
           ],
           "nota": "auto mis_plan"
         },
         {
           "dato": "misuratore",
           "rect": [
-            764.0,
-            116.0,
-            800.0,
-            155.2
+            784.5,
+            136.7,
+            820.5,
+            175.9
           ],
           "nota": "auto mis_sez"
         },
         {
           "dato": "motore",
           "rect": [
-            891.2,
-            584.0,
-            914.0,
-            606.0
+            911.7,
+            604.3,
+            934.5,
+            626.3
           ],
           "nota": "auto mot_plan"
         },
         {
           "dato": "motore",
           "rect": [
-            876.0,
-            166.0,
-            912.0,
-            189.2
+            896.5,
+            186.7,
+            932.5,
+            209.8
           ],
           "nota": "auto mot_sez"
         },
         {
           "dato": "quadro",
           "rect": [
-            766.6,
-            254.6,
-            804.6,
-            314.6
+            787.1,
+            275.2,
+            825.1,
+            335.1
           ],
           "nota": "auto tlc_sez"
         },
         {
           "dato": "pannello",
           "rect": [
-            839.0,
-            383.8,
-            857.0,
-            401.8
+            859.5,
+            404.3,
+            877.5,
+            422.3
           ],
           "nota": "auto richiamo C"
         },
         {
           "dato": "pannello",
           "rect": [
-            732.6,
-            336.6,
-            838.6,
-            436.6
+            753.1,
+            357.1,
+            859.1,
+            457.0
           ],
           "nota": "auto pannello (sopra stazione)"
         },
         {
           "dato": "tronchetti",
           "rect": [
-            960.6,
-            139.0,
-            984.6,
-            211.0
+            981.1,
+            159.7,
+            1005.1,
+            231.6
           ],
           "nota": "auto blocco B"
         },
         {
           "dato": "anelli",
           "rect": [
-            960.6,
-            133.8,
-            984.2,
-            248.2
+            981.1,
+            154.5,
+            1004.7,
+            268.8
           ],
           "nota": "auto prolunga"
         },
         {
           "dato": "anelli",
           "rect": [
-            743.0,
-            195.8,
-            751.0,
-            246.2
+            763.5,
+            216.4,
+            771.5,
+            266.8
           ],
           "nota": "auto prolunga"
         },
         {
           "dato": "anelli",
           "rect": [
-            843.8,
-            195.8,
-            859.8,
-            245.8
+            864.3,
+            216.4,
+            880.3,
+            266.4
           ],
           "nota": "auto prolunga"
         },
         {
           "dato": "anelli",
           "rect": [
-            747.8,
-            195.8,
-            756.6,
-            245.4
+            768.3,
+            216.4,
+            777.1,
+            266.0
           ],
           "nota": "auto prolunga"
         },
         {
           "dato": "passo_uomo",
           "rect": [
-            741.6,
-            245.0,
-            985.6,
-            257.0
+            762.1,
+            265.6,
+            1006.1,
+            277.6
           ],
           "nota": "auto soletta"
         },
         {
           "dato": "misuratore",
           "rect": [
-            27.8,
-            437.0,
-            281.8,
-            453.4
+            48.6,
+            457.4,
+            302.5,
+            473.8
           ],
           "nota": "legenda",
           "legenda": true
@@ -5174,10 +5380,10 @@
         {
           "dato": "passo_uomo",
           "rect": [
-            27.8,
-            319.8,
-            332.2,
-            350.6
+            48.6,
+            340.3,
+            352.9,
+            371.1
           ],
           "nota": "legenda",
           "legenda": true
@@ -5185,10 +5391,10 @@
         {
           "dato": "motore",
           "rect": [
-            27.8,
-            275.8,
-            152.2,
-            292.2
+            48.6,
+            296.4,
+            172.9,
+            312.8
           ],
           "nota": "legenda",
           "legenda": true
@@ -5196,10 +5402,10 @@
         {
           "dato": "quadro",
           "rect": [
-            27.8,
-            231.0,
-            361.0,
-            247.4
+            48.6,
+            251.6,
+            381.7,
+            268.0
           ],
           "nota": "legenda",
           "legenda": true
@@ -5207,10 +5413,10 @@
         {
           "dato": "pannello",
           "rect": [
-            24.6,
-            25.8,
-            299.8,
-            52.6
+            45.4,
+            46.6,
+            320.5,
+            73.4
           ],
           "nota": "legenda",
           "legenda": true
@@ -5218,10 +5424,10 @@
         {
           "dato": "anelli",
           "rect": [
-            24.6,
-            14.2,
-            271.0,
-            29.0
+            45.4,
+            35.0,
+            291.7,
+            49.8
           ],
           "nota": "legenda",
           "legenda": true
@@ -5229,10 +5435,10 @@
         {
           "dato": "tronchetti",
           "rect": [
-            24.6,
-            49.0,
-            292.6,
-            63.4
+            45.4,
+            69.8,
+            313.3,
+            84.1
           ],
           "nota": "legenda",
           "legenda": true
@@ -5242,6 +5448,10 @@
     "521": {
       "pdf": "schemi/34_521_Rio Gragnano_S.pdf",
       "titolo": "Nodo 521 - Rio Gragnano (vertice 34, tronco 5)",
+      "pagina": [
+        1191.0,
+        842.0
+      ],
       "dati": {
         "misuratore": "Codice misuratore di portata: W3305019000\nCodice quadro: W3304719000",
         "motore": "Codice motore (attuatore elettrico): 6X00075269",
@@ -5255,170 +5465,170 @@
         {
           "dato": "misuratore",
           "rect": [
-            766.0,
-            628.8,
-            803.2,
-            665.6
+            785.5,
+            649.1,
+            822.7,
+            685.9
           ],
           "nota": "auto mis_plan"
         },
         {
           "dato": "misuratore",
           "rect": [
-            767.2,
-            118.8,
-            803.2,
-            158.0
+            786.7,
+            139.5,
+            822.7,
+            178.6
           ],
           "nota": "auto mis_sez"
         },
         {
           "dato": "motore",
           "rect": [
-            653.2,
-            636.8,
-            676.0,
-            658.8
+            672.7,
+            657.1,
+            695.5,
+            679.1
           ],
           "nota": "auto mot_plan"
         },
         {
           "dato": "motore",
           "rect": [
-            655.2,
-            168.8,
-            691.2,
-            192.0
+            674.7,
+            189.4,
+            710.7,
+            212.6
           ],
           "nota": "auto mot_sez"
         },
         {
           "dato": "quadro",
           "rect": [
-            765.0,
-            299.4,
-            803.0,
-            359.4
+            784.5,
+            320.0,
+            822.5,
+            379.9
           ],
           "nota": "auto tlc_sez"
         },
         {
           "dato": "pannello",
           "rect": [
-            731.0,
-            381.4,
-            837.0,
-            481.4
+            750.5,
+            401.9,
+            856.4,
+            501.8
           ],
           "nota": "auto pannello (sopra stazione)"
         },
         {
           "dato": "tronchetti",
           "rect": [
-            579.4,
-            141.8,
-            603.4,
-            213.8
+            598.9,
+            162.5,
+            622.9,
+            234.4
           ],
           "nota": "auto blocco B"
         },
         {
           "dato": "tronchetti",
           "rect": [
-            569.8,
-            672.6,
-            584.6,
-            687.4
+            589.4,
+            692.9,
+            604.1,
+            707.7
           ],
           "nota": "auto richiamo B"
         },
         {
           "dato": "tronchetti",
           "rect": [
-            557.4,
-            199.8,
-            572.2,
-            214.6
+            577.0,
+            220.4,
+            591.8,
+            235.2
           ],
           "nota": "auto richiamo B"
         },
         {
           "dato": "anelli",
           "rect": [
-            621.8,
-            194.2,
-            635.8,
-            291.8
+            641.3,
+            214.8,
+            655.3,
+            312.4
           ],
           "nota": "auto prolunga"
         },
         {
           "dato": "anelli",
           "rect": [
-            715.8,
-            193.8,
-            729.8,
-            291.8
+            735.3,
+            214.4,
+            749.3,
+            312.4
           ],
           "nota": "auto prolunga"
         },
         {
           "dato": "anelli",
           "rect": [
-            730.6,
-            194.2,
-            744.6,
-            291.8
+            750.1,
+            214.8,
+            764.1,
+            312.4
           ],
           "nota": "auto prolunga"
         },
         {
           "dato": "anelli",
           "rect": [
-            824.6,
-            193.8,
-            839.0,
-            291.8
+            844.0,
+            214.4,
+            858.4,
+            312.4
           ],
           "nota": "auto prolunga"
         },
         {
           "dato": "anelli",
           "rect": [
-            882.2,
-            194.2,
-            896.2,
-            291.8
+            901.6,
+            214.8,
+            915.6,
+            312.3
           ],
           "nota": "auto prolunga"
         },
         {
           "dato": "anelli",
           "rect": [
-            976.2,
-            194.2,
-            990.2,
-            291.8
+            995.6,
+            214.8,
+            1009.6,
+            312.3
           ],
           "nota": "auto prolunga"
         },
         {
           "dato": "passo_uomo",
           "rect": [
-            620.4,
-            290.8,
-            991.6,
-            302.8
+            639.9,
+            311.3,
+            1011.0,
+            323.4
           ],
           "nota": "auto soletta"
         },
         {
           "dato": "misuratore",
           "rect": [
-            28.6,
-            436.6,
-            282.6,
-            453.0
+            48.4,
+            457.1,
+            302.3,
+            473.5
           ],
           "nota": "legenda",
           "legenda": true
@@ -5426,10 +5636,10 @@
         {
           "dato": "passo_uomo",
           "rect": [
-            28.6,
-            319.4,
-            333.0,
-            350.2
+            48.4,
+            340.0,
+            352.7,
+            370.8
           ],
           "nota": "legenda",
           "legenda": true
@@ -5437,10 +5647,10 @@
         {
           "dato": "motore",
           "rect": [
-            28.6,
-            275.4,
-            153.0,
-            291.8
+            48.4,
+            296.0,
+            172.7,
+            312.4
           ],
           "nota": "legenda",
           "legenda": true
@@ -5448,10 +5658,10 @@
         {
           "dato": "quadro",
           "rect": [
-            28.6,
-            230.6,
-            361.8,
-            247.0
+            48.4,
+            251.2,
+            381.4,
+            267.7
           ],
           "nota": "legenda",
           "legenda": true
@@ -5459,10 +5669,10 @@
         {
           "dato": "pannello",
           "rect": [
-            25.4,
-            25.4,
-            300.6,
-            52.2
+            45.2,
+            46.2,
+            320.3,
+            73.0
           ],
           "nota": "legenda",
           "legenda": true
@@ -5470,10 +5680,10 @@
         {
           "dato": "anelli",
           "rect": [
-            25.4,
-            13.8,
-            271.8,
-            28.6
+            45.2,
+            34.6,
+            291.5,
+            49.4
           ],
           "nota": "legenda",
           "legenda": true
@@ -5481,10 +5691,10 @@
         {
           "dato": "tronchetti",
           "rect": [
-            25.4,
-            48.6,
-            293.4,
-            63.0
+            45.2,
+            69.4,
+            313.1,
+            83.8
           ],
           "nota": "legenda",
           "legenda": true
@@ -5494,6 +5704,10 @@
     "522": {
       "pdf": "schemi/36_522_Rio Magnano_D.pdf",
       "titolo": "Nodo 522 - Rio Magnano (vertice 36, tronco 5)",
+      "pagina": [
+        1191.0,
+        842.0
+      ],
       "dati": {
         "misuratore": "Codice misuratore di portata: W3304619000\nCodice quadro: W3304519000",
         "motore": "Codice motore (attuatore elettrico): 6x00075268",
@@ -5505,90 +5719,90 @@
         {
           "dato": "misuratore",
           "rect": [
-            794.0,
-            566.4,
-            831.2,
-            603.2
+            814.5,
+            586.7,
+            851.7,
+            623.5
           ],
           "nota": "auto mis_plan"
         },
         {
           "dato": "misuratore",
           "rect": [
-            795.2,
-            112.0,
-            831.2,
-            151.2
+            815.7,
+            132.6,
+            851.7,
+            171.8
           ],
           "nota": "auto mis_sez"
         },
         {
           "dato": "motore",
           "rect": [
-            681.2,
-            574.4,
-            704.0,
-            596.4
+            701.7,
+            594.7,
+            724.5,
+            616.7
           ],
           "nota": "auto mot_plan"
         },
         {
           "dato": "motore",
           "rect": [
-            683.2,
-            162.0,
-            719.2,
-            185.2
+            703.7,
+            182.6,
+            739.7,
+            205.7
           ],
           "nota": "auto mot_sez"
         },
         {
           "dato": "quadro",
           "rect": [
-            793.4,
-            612.2,
-            833.4,
-            630.2
+            813.9,
+            632.5,
+            853.9,
+            650.4
           ],
           "nota": "auto tlc_plan"
         },
         {
           "dato": "quadro",
           "rect": [
-            793.0,
-            210.2,
-            831.0,
-            270.2
+            813.5,
+            230.7,
+            851.5,
+            290.7
           ],
           "nota": "auto tlc_sez"
         },
         {
           "dato": "pannello",
           "rect": [
-            812.2,
-            324.2,
-            830.2,
-            342.2
+            832.7,
+            344.6,
+            850.7,
+            362.6
           ],
           "nota": "auto richiamo C"
         },
         {
           "dato": "pannello",
           "rect": [
-            759.0,
-            292.2,
-            865.0,
-            392.2
+            779.5,
+            312.7,
+            885.5,
+            412.6
           ],
           "nota": "auto pannello (sopra stazione)"
         },
         {
           "dato": "misuratore",
           "rect": [
-            27.8,
-            437.0,
-            281.8,
-            453.4
+            48.6,
+            457.4,
+            302.5,
+            473.8
           ],
           "nota": "legenda",
           "legenda": true
@@ -5596,10 +5810,10 @@
         {
           "dato": "passo_uomo",
           "rect": [
-            27.8,
-            319.8,
-            332.2,
-            350.6
+            48.6,
+            340.3,
+            352.9,
+            371.1
           ],
           "nota": "legenda",
           "legenda": true
@@ -5607,10 +5821,10 @@
         {
           "dato": "motore",
           "rect": [
-            27.8,
-            275.4,
-            152.2,
-            291.8
+            48.6,
+            295.9,
+            172.9,
+            312.3
           ],
           "nota": "legenda",
           "legenda": true
@@ -5618,10 +5832,10 @@
         {
           "dato": "quadro",
           "rect": [
-            27.8,
-            231.0,
-            361.0,
-            247.4
+            48.6,
+            251.6,
+            381.6,
+            268.0
           ],
           "nota": "legenda",
           "legenda": true
@@ -5629,10 +5843,10 @@
         {
           "dato": "pannello",
           "rect": [
-            24.6,
-            25.4,
-            299.8,
-            52.2
+            45.4,
+            46.1,
+            320.5,
+            72.9
           ],
           "nota": "legenda",
           "legenda": true
@@ -5642,6 +5856,10 @@
     "523": {
       "pdf": "schemi/37_523_Dividendo_S.pdf",
       "titolo": "Nodo 523 - Dividendo (vertice 37, tronco 5)",
+      "pagina": [
+        1190.0,
+        842.0
+      ],
       "dati": {
         "misuratore": "Codice misuratore di portata: W3304E19000\nCodice quadro: W3304819000",
         "motore": "Codice motore (attuatore elettrico): 6X00075267",
@@ -5653,80 +5871,80 @@
         {
           "dato": "misuratore",
           "rect": [
-            762.0,
-            564.4,
-            799.2,
-            601.2
+            781.5,
+            585.7,
+            818.7,
+            622.5
           ],
           "nota": "auto mis_plan"
         },
         {
           "dato": "misuratore",
           "rect": [
-            763.2,
-            120.4,
-            799.2,
-            159.6
+            782.7,
+            142.1,
+            818.7,
+            181.2
           ],
           "nota": "auto mis_sez"
         },
         {
           "dato": "motore",
           "rect": [
-            682.8,
-            572.4,
-            705.6,
-            594.4
+            702.3,
+            593.7,
+            725.1,
+            615.7
           ],
           "nota": "auto mot_plan"
         },
         {
           "dato": "motore",
           "rect": [
-            684.8,
-            170.8,
-            720.8,
-            194.0
+            704.3,
+            192.4,
+            740.3,
+            215.6
           ],
           "nota": "auto mot_sez"
         },
         {
           "dato": "quadro",
           "rect": [
-            773.4,
-            210.6,
-            811.4,
-            270.6
+            792.9,
+            232.2,
+            830.9,
+            292.1
           ],
           "nota": "auto tlc_sez"
         },
         {
           "dato": "pannello",
           "rect": [
-            810.6,
-            312.2,
-            828.6,
-            330.2
+            830.1,
+            333.7,
+            848.1,
+            351.7
           ],
           "nota": "auto richiamo C"
         },
         {
           "dato": "pannello",
           "rect": [
-            739.4,
-            292.6,
-            845.4,
-            392.6
+            758.9,
+            314.1,
+            864.9,
+            414.0
           ],
           "nota": "auto pannello (sopra stazione)"
         },
         {
           "dato": "misuratore",
           "rect": [
-            28.2,
-            436.6,
-            282.2,
-            453.0
+            48.0,
+            458.0,
+            301.9,
+            474.4
           ],
           "nota": "legenda",
           "legenda": true
@@ -5734,10 +5952,10 @@
         {
           "dato": "passo_uomo",
           "rect": [
-            28.2,
-            319.4,
-            332.6,
-            350.2
+            48.0,
+            340.9,
+            352.3,
+            371.7
           ],
           "nota": "legenda",
           "legenda": true
@@ -5745,10 +5963,10 @@
         {
           "dato": "motore",
           "rect": [
-            28.2,
-            275.4,
-            152.6,
-            291.8
+            48.0,
+            296.9,
+            172.3,
+            313.3
           ],
           "nota": "legenda",
           "legenda": true
@@ -5756,10 +5974,10 @@
         {
           "dato": "quadro",
           "rect": [
-            28.2,
-            230.6,
-            361.4,
-            247.0
+            48.0,
+            252.2,
+            381.0,
+            268.5
           ],
           "nota": "legenda",
           "legenda": true
@@ -5767,10 +5985,10 @@
         {
           "dato": "pannello",
           "rect": [
-            25.0,
-            25.4,
-            300.2,
-            52.2
+            44.8,
+            47.1,
+            319.9,
+            73.9
           ],
           "nota": "legenda",
           "legenda": true
