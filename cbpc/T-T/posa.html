@@ -57,6 +57,7 @@
     .bar{ height:8px; background:#eef1f5; border-radius:999px; overflow:hidden; margin-top:4px; }
     .bar > div{ height:100%; background:var(--chart); width:0%; }
     td.L, th.L{ text-align:left !important; }
+    td.wrap{ white-space:normal; min-width:220px; }
     .sec{ margin-top:14px; }
     .warn{ color:#9a5b00; }
     tfoot td{ font-weight:700; background:#fafbfc; }
@@ -124,13 +125,28 @@
           <thead><tr>
             <th class="L">Tronco</th><th class="L">Impresa</th><th class="L">CIG</th><th>Importo contratto (€)</th>
             <th>Lungh. contratto (m)</th><th>Lungh. as-built (m)</th><th>Contabilizzato (€)</th><th>%</th>
-            <th class="L">Ultimazione</th><th>Da svincolare (€)</th><th class="L">CRE</th>
+            <th class="L">Ultimazione</th><th>Pagato (€)</th><th>Credito residuo (€)</th><th class="L">CRE</th>
           </tr></thead>
           <tbody id="posaRows"></tbody>
           <tfoot id="posaTot"></tfoot>
         </table>
       </div>
       <div class="note" id="posaNote"></div>
+      <div class="panelHeader sec" style="border:1px solid var(--border); border-radius:12px 12px 0 0; border-bottom:0;">
+        <div class="h">Interventi complementari (categorie B–H)</div>
+        <div class="hint">Lavorazioni specialistiche e forniture complementari per l'installazione e la messa in esercizio delle forniture PNRR, finanziate con risorse consortili.</div>
+      </div>
+      <div class="tableWrap" style="border-radius:0 0 12px 12px;">
+        <table>
+          <thead><tr>
+            <th class="L">Cat.</th><th class="L">Descrizione</th><th class="L">Operatore</th><th class="L">CIG</th><th class="L">Affidamento</th>
+            <th>Affidato (€)</th><th>Stato finale (€)</th><th>Pagato (€)</th><th>Credito residuo (€)</th><th class="L">Note</th>
+          </tr></thead>
+          <tbody id="icRows"></tbody>
+          <tfoot id="icTot"></tfoot>
+        </table>
+      </div>
+      <div class="note" id="icNote"></div>
       <div class="panelHeader sec" style="border:1px solid var(--border); border-radius:12px;">
         <div class="h">Documenti</div>
         <div class="note" id="docs"></div>
@@ -147,7 +163,7 @@
   const CRE = { "PV":"CRE PV Peveri.pdf.p7m", "1":"CRE T1.pdf", "2":"CRE T2.pdf", "3-1":"CRE T3-1.pdf", "3-2":"CRE T3-2.pdf", "4":"CRE T4.pdf" };
   function creFile(p){ return p.tronco === "5" ? (/Pagani/i.test(p.impresa) ? "CRE T5-Pagani.pdf" : "CRE T5-Gom.pdf") : CRE[p.tronco]; }
   function render(data){
-    document.getElementById('updated').textContent = 'Ultimo aggiornamento: 21/10/2026 (CRE)';
+    document.getElementById('updated').textContent = 'Ultimo aggiornamento: 18/11/2026 (DCA 400 e 401)';
     document.getElementById('delibera').textContent = 'Finanziamento: CBPC';
     const posa = data.lavori_posa || [];
     const sum = (k) => posa.reduce((a,p) => a + (p[k] || 0), 0);
@@ -155,7 +171,7 @@
     document.getElementById('totContr').textContent = eur(contr) + ' €';
     document.getElementById('totContrDetail').textContent = `${posa.length} contratti, ${new Set(posa.map(p => p.impresa)).size} imprese – oltre IVA`;
     document.getElementById('totCont').textContent = eur(cont) + ' €';
-    document.getElementById('totContDetail').textContent = `${pct(cont, contr).toFixed(2)}% dell'importo contrattuale – da svincolare ${eur(sum('ritenuta_eur'))} €`;
+    document.getElementById('totContDetail').textContent = `${pct(cont, contr).toFixed(2)}% dell'importo contrattuale – credito residuo ${eur(sum('ritenuta_eur'))} € oltre IVA`;
     document.getElementById('barCont').style.width = pct(cont, contr) + '%';
     document.getElementById('totLen').textContent = num(len) + ' m';
     document.getElementById('totLenDetail').textContent = 'Tronchi PV e 1–5';
@@ -163,15 +179,27 @@
       <td class="L">${esc(p.tronco)}</td><td class="L">${esc(p.impresa)}</td><td class="L">${esc(p.cig)}</td><td>${eur(p.importo_contratto_eur)}</td>
       <td>${p.lunghezza_contratto_m ? num(p.lunghezza_contratto_m,0) : '—'}</td><td>${num(p.lunghezza_asbuilt_m)}</td>
       <td>${eur(p.contabilizzato_eur)}</td><td>${pct(p.contabilizzato_eur, p.importo_contratto_eur).toFixed(2)}%</td>
-      <td class="L">${esc(p.ultimazione)}</td><td>${eur(p.ritenuta_eur)}</td>
+      <td class="L">${esc(p.ultimazione)}</td><td>${eur(p.pagato_eur)}</td><td>${eur(p.ritenuta_eur)}</td>
       <td class="L${/^Emesso/.test(p.cre) ? '' : ' warn'}"><a class="navlink" href="documenti/${encodeURI(creFile(p))}" target="_blank" rel="noopener">${esc(p.cre)}</a></td></tr>`).join('');
-    document.getElementById('posaTot').innerHTML = `<tr><td></td><td class="L">Totale</td><td></td><td>${eur(contr)}</td><td></td><td>${num(len)}</td><td>${eur(cont)}</td><td></td><td></td><td>${eur(sum('ritenuta_eur'))}</td><td></td></tr>`;
-    document.getElementById('posaNote').innerHTML = posa.filter(p => p.note).map(p => `• Tronco ${esc(p.tronco)} (${esc(p.impresa)}): ${esc(p.note)}`).join('<br>');
+    document.getElementById('posaTot').innerHTML = `<tr><td></td><td class="L">Totale</td><td></td><td>${eur(contr)}</td><td></td><td>${num(len)}</td><td>${eur(cont)}</td><td></td><td></td><td>${eur(sum('pagato_eur'))}</td><td>${eur(sum('ritenuta_eur'))}</td><td></td></tr>`;
+    const dp = data.lavori_posa_delibera || {};
+    document.getElementById('posaNote').innerHTML = (dp.numero ? `Stati finali della categoria A approvati con <a class="navlink" href="${dp.url}" target="_blank" rel="noopener">DCA ${esc(dp.numero)}</a> (A.PV1 già approvato con DCA 178 del 06/05/2026): stato finale ${eur(dp.stato_finale_eur)} €, pagamenti ${eur(dp.pagato_eur)} €, crediti residui ${eur(dp.credito_residuo_eur)} € + IVA ${eur(dp.iva_eur)} € = ${eur(dp.credito_residuo_iva_compresa_eur)} € (commessa ${esc(dp.commessa)}).<br>` : '')
+      + posa.filter(p => p.note).map(p => `• Tronco ${esc(p.tronco)} (${esc(p.impresa)}): ${esc(p.note)}`).join('<br>');
+    const ic = data.interventi_complementari || {}, voci = ic.voci || [];
+    const isum = (k) => voci.reduce((a,v) => a + (v[k] || 0), 0);
+    document.getElementById('icRows').innerHTML = voci.map(v => `<tr>
+      <td class="L">${esc(v.categoria)}</td><td class="L wrap">${esc(v.descrizione)}</td><td class="L">${esc(v.operatore)}</td><td class="L">${esc(v.cig)}</td>
+      <td class="L wrap">${esc(v.affidamento)}</td><td>${eur(v.importo_affidato_eur)}</td><td><b>${eur(v.stato_finale_eur)}</b></td>
+      <td>${eur(v.pagato_eur)}</td><td>${eur(v.credito_residuo_eur)}</td><td class="L wrap">${esc(v.note)}</td></tr>`).join('');
+    document.getElementById('icTot').innerHTML = `<tr><td></td><td class="L">Totale</td><td></td><td></td><td></td><td>${eur(isum('importo_affidato_eur'))}</td><td>${eur(isum('stato_finale_eur'))}</td><td>${eur(isum('pagato_eur'))}</td><td>${eur(isum('credito_residuo_eur'))}</td><td></td></tr>`;
+    document.getElementById('icNote').innerHTML = ic.delibera ? `Stati finali approvati con <a class="navlink" href="${ic.url}" target="_blank" rel="noopener">DCA ${esc(ic.delibera)}</a>. Crediti residui ${eur(isum('credito_residuo_eur'))} € oltre IVA 22% (${eur(isum('credito_residuo_eur')*0.22)} €), commessa ${esc(ic.commessa)}. Prestazioni finanziate con risorse consortili (CUP G58B24000030005), non rendicontate su ReGiS del CUP PNRR G99J21006930005.` : '';
     document.getElementById('docs').innerHTML = posa.map(p => `• <a class="navlink" href="documenti/${encodeURI(creFile(p))}" target="_blank" rel="noopener">CRE lavori di posa – tronco ${esc(p.tronco)} (${esc(p.impresa)})</a>`).join('<br>')
-      + '<br>• <a class="navlink" href="documenti/CRE%20Pompe.pdf" target="_blank" rel="noopener">CRE lavori di posa elettropompe ad asse verticale (GPG s.r.l., 18/06/2026)</a>';
+      + '<br>• <a class="navlink" href="documenti/CRE%20Pompe.pdf" target="_blank" rel="noopener">CRE lavori di posa elettropompe ad asse verticale (GPG s.r.l., 18/06/2026)</a>'
+      + (dp.url ? `<br>• <a class="navlink" href="${dp.url}" target="_blank" rel="noopener">Delibera del Comitato Amministrativo n. ${esc(dp.numero)} – Stati finali categoria A (posa)</a>` : '')
+      + (ic.url ? `<br>• <a class="navlink" href="${ic.url}" target="_blank" rel="noopener">Delibera del Comitato Amministrativo n. ${esc(ic.delibera)} – Stati finali categorie B-H (interventi complementari)</a>` : '');
   }
   fetch('forniture.json?cb=' + Date.now()).then(r => r.json()).then(render).catch(() => {
-    document.getElementById('posaRows').innerHTML = '<tr><td colspan="11">Errore nel caricamento dei dati</td></tr>';
+    document.getElementById('posaRows').innerHTML = '<tr><td colspan="12">Errore nel caricamento dei dati</td></tr>';
   });
 </script>
 </body>

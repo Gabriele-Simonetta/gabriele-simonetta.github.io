@@ -1,10 +1,11 @@
 {
-  "fonte_dati": "Collaudo tecnico-amministrativo e funzionale (Ing. Giacomo Morillo, 23/10/2026, prot. CBP/12487 del 26/10/2026) – QE finale forniture e servizi",
-  "ultimo_aggiornamento": "2026-10-23",
+  "fonte_dati": "Collaudo tecnico-amministrativo e funzionale (Ing. Giacomo Morillo, 23/10/2026, prot. CBP/12487 del 26/10/2026) e DCA 381 del 23/10/2026 (approvazione Stati finali lotti 1-10)",
+  "ultimo_aggiornamento": "2026-11-18",
   "ultima_delibera_comitato": {
-    "numero": "370 del 07/10/2026",
-    "data": "2026-10-07",
-    "oggetto": "SAF n. 10 e ultimo – Lotto 8"
+    "numero": "381 del 23/10/2026",
+    "data": "2026-10-23",
+    "oggetto": "Approvazione Stati finali dei lotti da 1 a 9 (forniture) e 10 (servizi)",
+    "url": "https://cbpiacenza.it/attachments/article/1748/CA_381.pdf"
   },
   "forniture": [
     {
@@ -16,8 +17,8 @@
       "quantita_totale": 2356044.5,
       "quantita_consegnata": 2356044.5,
       "quantita_posata": 2356044.5,
-      "stato_avanzamento": "Ultimato – collaudato",
-      "note": "Da liquidare: ritenuta 0,50% a svincolo dopo collaudo.",
+      "stato_avanzamento": "Ultimato – collaudato – stato finale approvato (DCA 381/2026)",
+      "note": "Da liquidare: ritenuta 0,50% a svincolo dopo approvazione del collaudo (DCA 381/2026).",
       "ultima_delibera": "486 del 03/12/2025",
       "cod_gara": "G03865",
       "operatore": "Consorzio Stabile Grifone",
@@ -31,7 +32,8 @@
       "liquidato_eur": 2344264.28,
       "da_liquidare_eur": 11780.22,
       "ritenuta_pct": 0.5,
-      "economia_vs_variante_eur": 0.0
+      "economia_vs_variante_eur": 0.0,
+      "data_stato_finale": "20/10/2026"
     },
     {
       "id": "F002",
@@ -42,8 +44,8 @@
       "quantita_totale": 454221.57,
       "quantita_consegnata": 454221.57,
       "quantita_posata": 454221.57,
-      "stato_avanzamento": "Ultimato – collaudato",
-      "note": "Da liquidare: ritenuta 0,50% a svincolo dopo collaudo.",
+      "stato_avanzamento": "Ultimato – collaudato – stato finale approvato (DCA 381/2026)",
+      "note": "Da liquidare: ritenuta 0,50% a svincolo dopo approvazione del collaudo (DCA 381/2026).",
       "ultima_delibera": "240 del 24/06/2026",
       "cod_gara": "G04324",
       "operatore": "Acquafert srl",
@@ -57,7 +59,8 @@
       "liquidato_eur": 451950.47,
       "da_liquidare_eur": 2271.1,
       "ritenuta_pct": 0.5,
-      "economia_vs_variante_eur": 80368.97
+      "economia_vs_variante_eur": 80368.97,
+      "data_stato_finale": "21/10/2026"
     },
     {
       "id": "F003",
@@ -68,8 +71,8 @@
       "quantita_totale": 448090.2,
       "quantita_consegnata": 448090.2,
       "quantita_posata": 448090.2,
-      "stato_avanzamento": "Ultimato – collaudato",
-      "note": "Da liquidare: ritenuta 0,50% a svincolo dopo collaudo.",
+      "stato_avanzamento": "Ultimato – collaudato – stato finale approvato (DCA 381/2026)",
+      "note": "Da liquidare: ritenuta 0,50% a svincolo dopo approvazione del collaudo (DCA 381/2026).",
       "ultima_delibera": "238 del 24/06/2026",
       "cod_gara": "G04325",
       "operatore": "Mottech-Italia srl",
@@ -83,7 +86,8 @@
       "liquidato_eur": 445849.75,
       "da_liquidare_eur": 2240.45,
       "ritenuta_pct": 0.5,
-      "economia_vs_variante_eur": 0.0
+      "economia_vs_variante_eur": 0.0,
+      "data_stato_finale": "21/10/2026"
     },
     {
       "id": "F004",
@@ -94,8 +98,8 @@
       "quantita_totale": 238322.7,
       "quantita_consegnata": 238322.7,
       "quantita_posata": 238322.7,
-      "stato_avanzamento": "Ultimato – collaudato",
-      "note": "Da liquidare: ritenuta 0,50% a svincolo dopo collaudo.",
+      "stato_avanzamento": "Ultimato – collaudato – stato finale approvato (DCA 381/2026)",
+      "note": "Da liquidare: ritenuta 0,50% a svincolo dopo approvazione del collaudo (DCA 381/2026).",
       "ultima_delibera": "484 del 03/12/2025",
       "cod_gara": "G04326",
       "operatore": "Consorzio Agrario Terrepadane scarl",
@@ -109,7 +113,8 @@
       "liquidato_eur": 237131.09,
       "da_liquidare_eur": 1191.61,
       "ritenuta_pct": 0.5,
-      "economia_vs_variante_eur": 0.0
+      "economia_vs_variante_eur": 0.0,
+      "data_stato_finale": "21/10/2026"
     },
     {
       "id": "F005",
@@ -120,8 +125,8 @@
       "quantita_totale": 241780.0,
       "quantita_consegnata": 241780.0,
       "quantita_posata": 241780.0,
-      "stato_avanzamento": "Ultimato – collaudato",
-      "note": "Da liquidare: ritenuta 0,50% a svincolo dopo collaudo.",
+      "stato_avanzamento": "Ultimato – collaudato – stato finale approvato (DCA 381/2026)",
+      "note": "Da liquidare: ritenuta 0,50% a svincolo dopo approvazione del collaudo (DCA 381/2026).",
       "cod_gara": "G03865",
       "operatore": "GPG srl",
       "base_gara_eur": 278684.0,
@@ -135,7 +140,8 @@
       "liquidato_eur": 240571.1,
       "da_liquidare_eur": 1208.9,
       "ritenuta_pct": 0.5,
-      "economia_vs_variante_eur": 2160.02
+      "economia_vs_variante_eur": 2160.02,
+      "data_stato_finale": "21/10/2026"
     },
     {
       "id": "F006",
@@ -146,8 +152,8 @@
       "quantita_totale": 77490.0,
       "quantita_consegnata": 77490.0,
       "quantita_posata": 77490.0,
-      "stato_avanzamento": "Ultimato – collaudato",
-      "note": "Da liquidare: ritenuta 0,50% a svincolo dopo collaudo.",
+      "stato_avanzamento": "Ultimato – collaudato – stato finale approvato (DCA 381/2026)",
+      "note": "Da liquidare: ritenuta 0,50% a svincolo dopo approvazione del collaudo (DCA 381/2026).",
       "ultima_delibera": "389 del 11/12/2024",
       "cod_gara": "G04327",
       "operatore": "Rotork Controls Italia srl",
@@ -161,7 +167,8 @@
       "liquidato_eur": 77102.55,
       "da_liquidare_eur": 387.45,
       "ritenuta_pct": 0.5,
-      "economia_vs_variante_eur": 0.0
+      "economia_vs_variante_eur": 0.0,
+      "data_stato_finale": "21/10/2026"
     },
     {
       "id": "F007",
@@ -172,8 +179,8 @@
       "quantita_totale": 92779.42,
       "quantita_consegnata": 92779.42,
       "quantita_posata": 92779.42,
-      "stato_avanzamento": "Ultimato – collaudato",
-      "note": "Da liquidare: ritenuta 0,50% a svincolo dopo collaudo.",
+      "stato_avanzamento": "Ultimato – collaudato – stato finale approvato (DCA 381/2026)",
+      "note": "Da liquidare: ritenuta 0,50% a svincolo dopo approvazione del collaudo (DCA 381/2026).",
       "ultima_delibera": "140 del 01/04/2026",
       "cod_gara": "G04328",
       "operatore": "Boccenti Giovanni & Figli srl",
@@ -187,7 +194,8 @@
       "liquidato_eur": 92315.52,
       "da_liquidare_eur": 463.9,
       "ritenuta_pct": 0.5,
-      "economia_vs_variante_eur": 682.27
+      "economia_vs_variante_eur": 682.27,
+      "data_stato_finale": "21/10/2026"
     },
     {
       "id": "F008",
@@ -198,8 +206,8 @@
       "quantita_totale": 36274.48,
       "quantita_consegnata": 36274.48,
       "quantita_posata": 36274.48,
-      "stato_avanzamento": "Ultimato – collaudato",
-      "note": "Da liquidare: ritenuta 0,50% a svincolo dopo collaudo.",
+      "stato_avanzamento": "Ultimato – collaudato – stato finale approvato (DCA 381/2026)",
+      "note": "Da liquidare: ritenuta 0,50% a svincolo dopo approvazione del collaudo (DCA 381/2026).",
       "cod_gara": "G04397",
       "operatore": "Davanzo srl",
       "base_gara_eur": 36652.0,
@@ -213,7 +221,8 @@
       "liquidato_eur": 36093.11,
       "da_liquidare_eur": 181.37,
       "ritenuta_pct": 0.5,
-      "economia_vs_variante_eur": 377.52
+      "economia_vs_variante_eur": 377.52,
+      "data_stato_finale": "21/10/2026"
     },
     {
       "id": "F009",
@@ -224,8 +233,8 @@
       "quantita_totale": 14700.0,
       "quantita_consegnata": 14700.0,
       "quantita_posata": 14700.0,
-      "stato_avanzamento": "Ultimato – collaudato",
-      "note": "Da liquidare: ritenuta 0,50% a svincolo dopo collaudo.",
+      "stato_avanzamento": "Ultimato – collaudato – stato finale approvato (DCA 381/2026)",
+      "note": "Da liquidare: ritenuta 0,50% a svincolo dopo approvazione del collaudo (DCA 381/2026).",
       "cod_gara": "G04398",
       "operatore": "Consorzio Stabile Grifone",
       "base_gara_eur": 16475.0,
@@ -239,7 +248,8 @@
       "liquidato_eur": 14626.5,
       "da_liquidare_eur": 73.5,
       "ritenuta_pct": 0.5,
-      "economia_vs_variante_eur": 0.0
+      "economia_vs_variante_eur": 0.0,
+      "data_stato_finale": "21/10/2026"
     },
     {
       "id": "S010",
@@ -250,8 +260,8 @@
       "quantita_totale": 355717.16,
       "quantita_consegnata": 355717.16,
       "quantita_posata": 355717.16,
-      "stato_avanzamento": "Ultimato – collaudato",
-      "note": "Da liquidare: ritenuta 0,50% a svincolo dopo collaudo.",
+      "stato_avanzamento": "Ultimato – collaudato – stato finale approvato (DCA 381/2026)",
+      "note": "Da liquidare: ritenuta 0,50% a svincolo dopo approvazione del collaudo (DCA 381/2026).",
       "cod_gara": "G03876",
       "operatore": "Elios srl",
       "base_gara_eur": 401602.15,
@@ -265,7 +275,8 @@
       "liquidato_eur": 353938.58,
       "da_liquidare_eur": 1778.58,
       "ritenuta_pct": 0.5,
-      "economia_vs_variante_eur": 0.0
+      "economia_vs_variante_eur": 0.0,
+      "data_stato_finale": "21/10/2026"
     }
   ],
   "delibere_forniture": [
@@ -417,6 +428,16 @@
       "contabilizzato_eur": 36274.48,
       "percentuale_avanzamento": 100.0,
       "url": "https://cbpiacenza.it/attachments/article/1748/CA_370.pdf"
+    },
+    {
+      "numero": "381 del 23/10/2026",
+      "data": "2026-10-23",
+      "lotto": "1-10",
+      "cig": "tutti i lotti",
+      "oggetto": "Approvazione Stati finali e crediti residui",
+      "contabilizzato_eur": 4315420.03,
+      "percentuale_avanzamento": 100.0,
+      "url": "https://cbpiacenza.it/attachments/article/1748/CA_381.pdf"
     }
   ],
   "collaudo": {
@@ -426,7 +447,11 @@
     "totale_stato_finale_A_eur": 4315420.03,
     "totale_liquidato_A_eur": 4293842.95,
     "totale_da_liquidare_A_eur": 21577.08,
-    "importo_complessivo_iva_compresa_eur": 5766734.54
+    "importo_complessivo_iva_compresa_eur": 5766734.54,
+    "delibera_stati_finali": "381 del 23/10/2026",
+    "delibera_stati_finali_url": "https://cbpiacenza.it/attachments/article/1748/CA_381.pdf",
+    "totale_da_liquidare_A_iva_compresa_eur": 26324.04,
+    "commessa": "22-PROGET-014 task 210"
   },
   "lavori_posa": [
     {
@@ -440,8 +465,11 @@
       "contabilizzato_eur": 79337.37,
       "ultimazione": "26/02/2026",
       "cre": "Emesso 03/05/2026",
-      "ritenuta_eur": 0,
-      "note": "Tratto di variante RDB-Bruso. Importo con variante; affidamento iniziale € 72.689,78 (DCA 469 del 26/11/2025). Saldo pagato con CP n. 1 del 29/04/2026"
+      "ritenuta_eur": 11028.1,
+      "note": "Tratto di variante RDB-Bruso. Affidamento iniziale € 72.689,78 (DCA 469 del 19/11/2025), contratto rep. 1731 del 12/03/2026; contabilità finale rideterminata in € 79.337,37 e CRE approvati con DCA 178 del 06/05/2026. Credito residuo € 11.028,10 oltre IVA (DCA 400/2026).",
+      "pagato_eur": 68309.27,
+      "data_stato_finale": "04/05/2026",
+      "delibera_stato_finale": "178 del 06/05/2026"
     },
     {
       "tronco": "1",
@@ -454,7 +482,10 @@
       "contabilizzato_eur": 106134.95,
       "ultimazione": "26/02/2026",
       "cre": "Emesso 21/10/2026",
-      "ritenuta_eur": 530.67
+      "ritenuta_eur": 530.67,
+      "pagato_eur": 105604.28,
+      "data_stato_finale": "21/10/2026",
+      "delibera_stato_finale": "400 del 18/11/2026"
     },
     {
       "tronco": "2",
@@ -467,7 +498,10 @@
       "contabilizzato_eur": 130847.84,
       "ultimazione": "26/02/2026",
       "cre": "Emesso 21/10/2026",
-      "ritenuta_eur": 654.24
+      "ritenuta_eur": 654.24,
+      "pagato_eur": 130193.6,
+      "data_stato_finale": "21/10/2026",
+      "delibera_stato_finale": "400 del 18/11/2026"
     },
     {
       "tronco": "3-1",
@@ -481,7 +515,10 @@
       "ultimazione": "31/01/2025",
       "cre": "Emesso 21/10/2026",
       "ritenuta_eur": 9625.89,
-      "note": "Importo con variante DCA 245/2025; contratto iniziale € 54.248,52. Da svincolare € 9.625,89 = lavori in variante € 9.215,62 + ritenuta 0,50% € 410,27"
+      "note": "Importo con variante DCA 245/2025; contratto iniziale € 54.248,52. Da svincolare € 9.625,89 = lavori in variante € 9.215,62 + ritenuta 0,50% € 410,27",
+      "pagato_eur": 81643.25,
+      "data_stato_finale": "21/10/2026",
+      "delibera_stato_finale": "400 del 18/11/2026"
     },
     {
       "tronco": "3-2",
@@ -494,7 +531,10 @@
       "contabilizzato_eur": 73681.21,
       "ultimazione": "26/02/2026",
       "cre": "Emesso 21/10/2026",
-      "ritenuta_eur": 368.41
+      "ritenuta_eur": 368.41,
+      "pagato_eur": 73312.8,
+      "data_stato_finale": "21/10/2026",
+      "delibera_stato_finale": "400 del 18/11/2026"
     },
     {
       "tronco": "4",
@@ -507,7 +547,10 @@
       "contabilizzato_eur": 157327.73,
       "ultimazione": "23/04/2026",
       "cre": "Emesso 21/10/2026",
-      "ritenuta_eur": 786.64
+      "ritenuta_eur": 786.64,
+      "pagato_eur": 156541.09,
+      "data_stato_finale": "21/10/2026",
+      "delibera_stato_finale": "400 del 18/11/2026"
     },
     {
       "tronco": "5",
@@ -521,7 +564,10 @@
       "ultimazione": "Risoluzione consensuale 16/01/2026",
       "cre": "Emesso 21/10/2026",
       "ritenuta_eur": 373.92,
-      "note": "Tronco 5 contrattuale 2.873 m: 56,55% eseguito da GOM"
+      "note": "Tronco 5 contrattuale 2.873 m: 56,55% eseguito da GOM",
+      "pagato_eur": 74410.98,
+      "data_stato_finale": "21/10/2026",
+      "delibera_stato_finale": "400 del 18/11/2026"
     },
     {
       "tronco": "5",
@@ -535,7 +581,113 @@
       "ultimazione": "24/04/2026",
       "cre": "Emesso 21/10/2026",
       "ritenuta_eur": 400.92,
-      "note": "Completamento tronco 5 (43,45%)"
+      "note": "Completamento tronco 5 (43,45%)",
+      "pagato_eur": 79783.54,
+      "data_stato_finale": "21/10/2026",
+      "delibera_stato_finale": "400 del 18/11/2026"
     }
-  ]
+  ],
+  "lavori_posa_delibera": {
+    "numero": "400 del 18/11/2026",
+    "url": "https://cbpiacenza.it/attachments/article/1748/CA_400.pdf",
+    "oggetto": "Approvazione degli Stati finali della categoria A e determinazione dei crediti residui",
+    "stato_finale_eur": 793567.6,
+    "pagato_eur": 769798.81,
+    "credito_residuo_eur": 23768.79,
+    "iva_eur": 5229.13,
+    "credito_residuo_iva_compresa_eur": 28997.92,
+    "commessa": "24-DIRTEC-009 task 040"
+  },
+  "interventi_complementari": {
+    "delibera": "401 del 18/11/2026",
+    "url": "https://cbpiacenza.it/attachments/article/1748/CA_401.pdf",
+    "oggetto": "Approvazione degli Stati finali delle categorie B, C, D, E, F, G e H e determinazione dei crediti residui",
+    "commessa": "24-DIRTEC-009 task 040",
+    "voci": [
+      {
+        "categoria": "B",
+        "descrizione": "Installazione e alimentazione stazioni di telecontrollo: kit fotovoltaici, cablaggi e installazione in campo delle stazioni del Lotto 3 PNRR",
+        "operatore": "PIE Global Service S.r.l.",
+        "cig": "BAF9880BA1",
+        "affidamento": "DCA 133 del 25/03/2026",
+        "importo_affidato_eur": 147896.0,
+        "stato_finale_eur": 142614.0,
+        "pagato_eur": 142614.0,
+        "credito_residuo_eur": 0.0,
+        "note": "CRE 29/04/2026"
+      },
+      {
+        "categoria": "C",
+        "descrizione": "Strumentazione di misura e supervisione: sistema SCADA e licenze, canone Cloud e SIM, misuratore di portata DN 300, giunti di smontaggio e staffe",
+        "operatore": "Mottech-Italia S.r.l.",
+        "cig": "BB113DDB1D",
+        "affidamento": "Presidente n. 5 del 31/03/2026 (ratifica DCA 137 del 01/04/2026)",
+        "importo_affidato_eur": 29500.0,
+        "stato_finale_eur": 29500.0,
+        "pagato_eur": 29500.0,
+        "credito_residuo_eur": 0.0,
+        "note": "CRE 29/04/2026"
+      },
+      {
+        "categoria": "D",
+        "descrizione": "Fornitura e posa armadi stradali in vetroresina per quadri delle stazioni TLC",
+        "operatore": "Energy 2000 S.a.s.",
+        "cig": "BB113CDDE8",
+        "affidamento": "Presidente n. 6 del 31/03/2026",
+        "importo_affidato_eur": 35529.0,
+        "stato_finale_eur": 35529.0,
+        "pagato_eur": 35529.0,
+        "credito_residuo_eur": 0.0,
+        "note": "CRE 29/04/2026"
+      },
+      {
+        "categoria": "E",
+        "descrizione": "Posa elettropompe ad asse verticale: 2 all'impianto RDB e 1 all'impianto Bruso, con telai e tronchetti",
+        "operatore": "GPG S.r.l.",
+        "cig": "BA40318A2F",
+        "affidamento": "Presidente n. 3 del 06/02/2026 (ratifica DCA 71 del 17/02/2026)",
+        "importo_affidato_eur": 30845.0,
+        "stato_finale_eur": 30845.0,
+        "pagato_eur": 30690.77,
+        "credito_residuo_eur": 154.23,
+        "note": "SAL n. 1 e ultimo DCA 230 del 17/06/2026; CRE 18/06/2026"
+      },
+      {
+        "categoria": "F",
+        "descrizione": "Fornitura pezzi speciali in acciaio per il collegamento di condotte e attrezzature",
+        "operatore": "G.M. Tecnorappresentanze S.r.l.",
+        "cig": "BB6CCF42E7",
+        "affidamento": "DCA 168 del 29/04/2026",
+        "importo_affidato_eur": 59977.8,
+        "stato_finale_eur": 64087.4,
+        "pagato_eur": 64087.4,
+        "credito_residuo_eur": 0.0,
+        "note": "Maggiore fornitura OF26-DIRTEC-064 del 13/10/2026 (€ 4.109,60)"
+      },
+      {
+        "categoria": "G",
+        "descrizione": "Fornitura prolunghe rinforzate in cemento 150×150 cm per pozzetti di sezionamento e derivazione",
+        "operatore": "Davanzo S.r.l.",
+        "cig": "B8D2A00706",
+        "affidamento": "DCA 452 del 05/11/2025",
+        "importo_affidato_eur": 15000.0,
+        "stato_finale_eur": 15000.0,
+        "pagato_eur": 10660.0,
+        "credito_residuo_eur": 4340.0,
+        "note": "Importo massimo presunto"
+      },
+      {
+        "categoria": "H",
+        "descrizione": "Fornitura complementare di ulteriori 22 prolunghe rinforzate",
+        "operatore": "Davanzo S.r.l.",
+        "cig": "BD146815EE",
+        "affidamento": "DCA 369 del 07/10/2026",
+        "importo_affidato_eur": 5307.0,
+        "stato_finale_eur": 5307.0,
+        "pagato_eur": 0.0,
+        "credito_residuo_eur": 5307.0,
+        "note": ""
+      }
+    ]
+  }
 }
